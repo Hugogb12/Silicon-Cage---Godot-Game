@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c5uqeetlgo56l"]
+
+[ext_resource type="Texture2D" uid="uid://peyqywvu0kxv" path="res://materials/textures/psx_house_stove_enamel_01.png" id="1_tuhyi"]
+
+[resource]
+albedo_texture = ExtResource("1_tuhyi")

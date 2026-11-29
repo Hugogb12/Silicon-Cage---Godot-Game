@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://ba4dq1d416y7l"]
+
+[ext_resource type="PackedScene" uid="uid://wacfffmajmyo" path="res://assets/Props/bedroom1/Bed Double.fbx" id="1_d46ao"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(9.455, 1.49, 10.01)
+
+[node name="Bed Double" unique_id=907390640 instance=ExtResource("1_d46ao")]
+transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, 0, 0, 0)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1" unique_id=108742527]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=1165552882]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.335)
+shape = SubResource("BoxShape3D_g4v7s")

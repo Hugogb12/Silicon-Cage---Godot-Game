@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://cnus6g5l7oc7p"]
+
+[ext_resource type="Script" uid="uid://boouqsfnwh03x" path="res://scripts/death_screen.gd" id="1_n1nej"]
+[ext_resource type="FontFile" uid="uid://jdsqovx0pcwh" path="res://UI/VT323-Regular.ttf" id="2_tawod"]
+
+[node name="DeathScreen" type="Control" unique_id=502765076]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_n1nej")
+
+[node name="root" type="Control" parent="." unique_id=902189241]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="root" unique_id=548177348]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.01, 0.01, 0.01, 0.36078432)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="root" unique_id=1011756391]
+layout_mode = 0
+offset_left = 397.0
+offset_top = 226.0
+offset_right = 746.0
+offset_bottom = 315.0
+theme_override_fonts/normal_font = ExtResource("2_tawod")
+theme_override_font_sizes/normal_font_size = 60
+bbcode_enabled = true
+text = "[center] DESCONECTADO"
+
+[node name="RetryButton" type="Button" parent="root" unique_id=1712861391]
+layout_mode = 0
+offset_left = 498.0
+offset_top = 327.0
+offset_right = 671.0
+offset_bottom = 358.0
+text = "TENTAR NOVAMENTE"

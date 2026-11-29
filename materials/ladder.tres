@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ugo7apgol6bj"]
+
+[ext_resource type="Texture2D" uid="uid://cuxv2pokhhbp8" path="res://materials/textures/Ground068.png" id="1_a6ntp"]
+
+[resource]
+albedo_color = Color(0.87152624, 0.526333, 0.3316424, 1)
+albedo_texture = ExtResource("1_a6ntp")
+uv1_scale = Vector3(7.08, 0.71, 1)

@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bkcgmhtyj735b"]
+
+[ext_resource type="PackedScene" uid="uid://drnagioyl2akc" path="res://assets/Props/bedroom1/Bed Single.fbx" id="1_swl8y"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(4.99, 1.285, 11.085)
+
+[node name="Bed Single" unique_id=1544257615 instance=ExtResource("1_swl8y")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1" unique_id=383286054]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=1067473696]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.9)
+shape = SubResource("BoxShape3D_g4v7s")

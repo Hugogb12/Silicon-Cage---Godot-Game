@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cghnpca5luuo7"]
+
+[ext_resource type="Script" uid="uid://bj5hwgract6uq" path="res://scripts/destination.gd" id="1_7bn5g"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+
+[node name="destination" type="Node3D" unique_id=1782026586]
+script = ExtResource("1_7bn5g")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1288665905]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1150588706]
+shape = SubResource("BoxShape3D_g4v7s")
+
+[connection signal="body_entered" from="Area3D" to="." method="enter_trigger"]

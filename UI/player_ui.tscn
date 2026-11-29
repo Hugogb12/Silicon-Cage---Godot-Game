@@ -1,0 +1,106 @@
+[gd_scene format=3 uid="uid://d1kfxl7y2fanh"]
+
+[ext_resource type="Script" uid="uid://b17fxmgdxbjix" path="res://scripts/player_ui.gd" id="1_b8q8m"]
+[ext_resource type="Shader" uid="uid://cr70jmt08s0l6" path="res://materials/psx.gdshader" id="1_nplvd"]
+[ext_resource type="Texture2D" uid="uid://bdsqsx8d4vh8w" path="res://materials/crosshair.png" id="2_kwigr"]
+[ext_resource type="PackedScene" uid="uid://bhgrhtup7gc45" path="res://UI/document_ui_2.tscn" id="2_qf5vc"]
+[ext_resource type="PackedScene" uid="uid://bs0fhopp6osdw" path="res://UI/pause_menu.tscn" id="4_ccqt3"]
+[ext_resource type="PackedScene" uid="uid://c2xlud7vhxrq5" path="res://UI/code_door.tscn" id="4_xmsn8"]
+[ext_resource type="PackedScene" uid="uid://dvullw2kyvt2s" path="res://UI/document_ui.tscn" id="7_8w2om"]
+[ext_resource type="PackedScene" uid="uid://ddylt5lf4pc57" path="res://UI/settings.tscn" id="8_an3gc"]
+[ext_resource type="FontFile" uid="uid://jdsqovx0pcwh" path="res://UI/VT323-Regular.ttf" id="8_qf5vc"]
+[ext_resource type="PackedScene" uid="uid://diuupb2wgperl" path="res://UI/credits.tscn" id="9_byocv"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_57qmd"]
+render_priority = 0
+shader = ExtResource("1_nplvd")
+shader_parameter/albedo_color = Color(1, 1, 1, 1)
+shader_parameter/vertex_color_mix = 1.0
+shader_parameter/texture_filter = 0
+shader_parameter/uv_scale = Vector2(1, 1)
+shader_parameter/uv_offset = Vector2(0, 0)
+shader_parameter/uv_scroll = Vector2(0, 0)
+shader_parameter/affine = 1.0
+shader_parameter/affine_limit = 0.35
+shader_parameter/pixel_size = 3.0
+shader_parameter/snap_strength = 1.0
+shader_parameter/jitter = 0.0
+shader_parameter/jitter_rate = 12.0
+shader_parameter/lit = 1.0
+shader_parameter/glow = 0.0
+shader_parameter/emission_strength = 1.0
+shader_parameter/matcap_amount = 0.0
+shader_parameter/billboard = 0
+shader_parameter/fog_amount = 0.0
+shader_parameter/fog_color = Color(0.05, 0.06, 0.08, 1)
+shader_parameter/fog_start = 8.0
+shader_parameter/fog_end = 30.0
+shader_parameter/color_bits = 5
+shader_parameter/dither_amount = 1.0
+shader_parameter/cutout = 0.0
+
+[node name="player_ui" type="Control" unique_id=116921673]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_b8q8m")
+
+[node name="document_ui2" parent="." unique_id=2124540871 instance=ExtResource("2_qf5vc")]
+
+[node name="document_ui" parent="." unique_id=1040432032 instance=ExtResource("7_8w2om")]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1216417486]
+
+[node name="crosshair" type="CenterContainer" parent="CanvasLayer" unique_id=64654566]
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="crosshair_texture" type="TextureRect" parent="CanvasLayer/crosshair" unique_id=761498752]
+material = SubResource("ShaderMaterial_57qmd")
+layout_mode = 2
+texture = ExtResource("2_kwigr")
+
+[node name="code_door" parent="." unique_id=1365875388 instance=ExtResource("4_xmsn8")]
+
+[node name="pause_menu" parent="." unique_id=1814774542 instance=ExtResource("4_ccqt3")]
+
+[node name="settings" parent="." unique_id=382261446 instance=ExtResource("8_an3gc")]
+layer = 2
+
+[node name="credits" parent="." unique_id=1564445061 instance=ExtResource("9_byocv")]
+layer = 2
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=232632691]
+layout_mode = 0
+offset_left = 13.0
+offset_top = -15.0
+offset_right = 327.0
+offset_bottom = 150.0
+theme_override_fonts/normal_font = ExtResource("8_qf5vc")
+theme_override_font_sizes/normal_font_size = 26
+bbcode_enabled = true
+text = "[shake]
+OBJETIVO:
+SAIA DA CASA
+
+[E] interagir
+[F] ligar/desligar lanterna"
+
+[connection signal="pressed" from="code_door/Button" to="." method="confirm_password"]
+[connection signal="pressed" from="pause_menu/resume" to="." method="resume_game"]
+[connection signal="pressed" from="pause_menu/settings" to="." method="open_Settings"]
+[connection signal="pressed" from="pause_menu/credits" to="." method="open_credits"]
+[connection signal="pressed" from="pause_menu/quit" to="." method="quit_game"]
+[connection signal="pressed" from="settings/x_button" to="." method="close_Settings"]
+[connection signal="pressed" from="credits/Button" to="." method="close_credits"]
+
+[editable path="document_ui2"]
+[editable path="document_ui"]
+[editable path="code_door"]
+[editable path="pause_menu"]
+[editable path="settings"]
+[editable path="credits"]

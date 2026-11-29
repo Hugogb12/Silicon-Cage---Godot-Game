@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://bbu1rq0jcbe8u"]
+
+[ext_resource type="Script" uid="uid://bchcbye5hd8ro" path="res://scripts/enemy.gd" id="1_k58eq"]
+[ext_resource type="PackedScene" uid="uid://u8ss5qln7m4k" path="res://scenery/enemy_model.tscn" id="2_86f53"]
+[ext_resource type="AudioStream" uid="uid://bpfn125ir27ar" path="res://audio/Glitched Robot Scream.wav" id="3_6swjh"]
+[ext_resource type="AudioStream" uid="uid://bxrspvvu82mf3" path="res://audio/Robot_walking_sound_effect_terminator_heavy_metal_technology_sound.wav" id="4_n0aos"]
+[ext_resource type="AudioStream" uid="uid://bhl5tilpmdivl" path="res://audio/jokerzillagames-robot-breathing-366928.wav" id="5_cnyvu"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_g4v7s"]
+
+[node name="enemy" type="CharacterBody3D" unique_id=652266332]
+script = ExtResource("1_k58eq")
+
+[node name="Model" parent="." unique_id=789279410 instance=ExtResource("2_86f53")]
+transform = Transform3D(-1.105, 0, 1.6685037e-07, 0, 1.105, 0, -1.6685037e-07, 0, -1.105, -0.03510421, -0.8711518, 0.39204922)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1699829227]
+transform = Transform3D(0.69, 0, 0, 0, 0.69, 0, 0, 0, 0.69, 0, -0.22503999, -0.24805337)
+shape = SubResource("CapsuleShape3D_g4v7s")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=471810928]
+avoidance_enabled = true
+radius = 1.0
+
+[node name="chasecast" type="RayCast3D" parent="." unique_id=1241724202]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.24515697, 1.07161515e-08)
+target_position = Vector3(0, -10, 0)
+
+[node name="chasecast2" type="RayCast3D" parent="." unique_id=1158017703]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.24515697, 1.07161515e-08)
+target_position = Vector3(5, -10, 0)
+
+[node name="chasecast3" type="RayCast3D" parent="." unique_id=198437968]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.24515697, 1.07161515e-08)
+target_position = Vector3(-5, -10, 0)
+
+[node name="chasecast4" type="RayCast3D" parent="." unique_id=2023167354]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.24515697, 1.07161515e-08)
+target_position = Vector3(-2.5, -10, 0)
+
+[node name="chasecast5" type="RayCast3D" parent="." unique_id=1815012962]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.24515697, 1.07161515e-08)
+target_position = Vector3(2.5, -10, 0)
+
+[node name="killcast" type="Node3D" parent="." unique_id=1167672965]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, -0.0010000053, -0.5645425, -0.059953656)
+
+[node name="killcast" type="RayCast3D" parent="killcast" unique_id=1761317770]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3531701e-07, 0.03262657, -6.7658505e-08)
+enabled = false
+target_position = Vector3(0, 1, 0)
+
+[node name="jumpscare_cam" type="Camera3D" parent="." unique_id=1129484428]
+transform = Transform3D(-1, -3.8796614e-08, -7.834261e-08, 0, 0.89613503, -0.44378152, 8.742278e-08, -0.44378152, -0.89613503, -1.9131818e-08, 0.5599173, -0.452153)
+
+[node name="jumpscare_sound" type="AudioStreamPlayer2D" parent="." unique_id=1594406462]
+stream = ExtResource("3_6swjh")
+
+[node name="step_player" type="AudioStreamPlayer3D" parent="." unique_id=400067215]
+stream = ExtResource("4_n0aos")
+unit_size = 20.0
+max_distance = 20.0
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=1663548549]
+stream = ExtResource("5_cnyvu")
+unit_size = 20.0
+autoplay = true
+max_distance = 20.0

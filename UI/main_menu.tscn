@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://dk40crljghvwq"]
+
+[ext_resource type="FontFile" uid="uid://jdsqovx0pcwh" path="res://UI/VT323-Regular.ttf" id="1_p8ccj"]
+[ext_resource type="Script" uid="uid://de2ph8h6ua2da" path="res://scripts/main_menu.gd" id="1_tk8dj"]
+
+[node name="main_menu" type="Control" unique_id=477574725]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_tk8dj")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1889572312]
+layout_mode = 0
+offset_right = 1157.0
+offset_bottom = 657.0
+color = Color(0, 0, 0, 1)
+
+[node name="Button" type="Button" parent="." unique_id=608871607]
+layout_mode = 0
+offset_left = 538.0
+offset_top = 288.0
+offset_right = 642.0
+offset_bottom = 356.0
+theme_override_fonts/font = ExtResource("1_p8ccj")
+theme_override_font_sizes/font_size = 60
+text = "PLAY"
+flat = true
+
+[node name="title" type="Button" parent="." unique_id=1133404705]
+layout_mode = 0
+offset_left = 339.0
+offset_top = 170.0
+offset_right = 841.0
+offset_bottom = 297.0
+theme_override_fonts/font = ExtResource("1_p8ccj")
+theme_override_font_sizes/font_size = 60
+text = "Silicon Cage"
+flat = true

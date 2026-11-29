@@ -1,0 +1,205 @@
+[gd_scene format=3 uid="uid://comn3jx3lqli5"]
+
+[ext_resource type="PackedScene" uid="uid://dthfhmvqfbr0m" path="res://assets/Props/Kitchen/psx_prop_stove_01.fbx" id="1_5aulb"]
+[ext_resource type="Texture2D" uid="uid://hn8pnkvhnodb" path="res://materials/textures/psx_house_cabinet_paint_01.png" id="2_8rk3l"]
+[ext_resource type="Shader" uid="uid://b2hn7ewgtbfvj" path="res://addons/psx_shader/shaders/psx.gdshader" id="2_sv3xi"]
+[ext_resource type="Texture2D" uid="uid://peyqywvu0kxv" path="res://materials/textures/psx_house_stove_enamel_01.png" id="2_xpmk8"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_1qfwr"]
+render_priority = 0
+shader = ExtResource("2_sv3xi")
+shader_parameter/albedo_tex = ExtResource("2_8rk3l")
+shader_parameter/albedo_color = Color(1, 1, 1, 1)
+shader_parameter/vertex_color_mix = 1.0
+shader_parameter/texture_filter = 0
+shader_parameter/uv_scale = Vector2(0.985, 1.02)
+shader_parameter/uv_offset = Vector2(0, 0)
+shader_parameter/uv_scroll = Vector2(0, 0)
+shader_parameter/affine = 1.0
+shader_parameter/affine_limit = 0.35
+shader_parameter/pixel_size = 3.0
+shader_parameter/snap_strength = 1.0
+shader_parameter/jitter = 0.0
+shader_parameter/jitter_rate = 12.0
+shader_parameter/lit = 0.8999999798832
+shader_parameter/glow = 0.0
+shader_parameter/emission_strength = 1.0
+shader_parameter/matcap_amount = 0.0
+shader_parameter/billboard = 0
+shader_parameter/fog_amount = 0.0
+shader_parameter/fog_color = Color(0.05, 0.06, 0.08, 1)
+shader_parameter/fog_start = 8.0
+shader_parameter/fog_end = 30.0
+shader_parameter/color_bits = 5
+shader_parameter/dither_amount = 1.0
+shader_parameter/cutout = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nkuxy"]
+render_priority = 0
+shader = ExtResource("2_sv3xi")
+shader_parameter/albedo_tex = ExtResource("2_8rk3l")
+shader_parameter/albedo_color = Color(0.69135684, 0.6913568, 0.69135684, 1)
+shader_parameter/vertex_color_mix = 1.0
+shader_parameter/texture_filter = 0
+shader_parameter/uv_scale = Vector2(0.985, 1.02)
+shader_parameter/uv_offset = Vector2(0, 0)
+shader_parameter/uv_scroll = Vector2(0, 0)
+shader_parameter/affine = 1.0
+shader_parameter/affine_limit = 0.35
+shader_parameter/pixel_size = 3.0
+shader_parameter/snap_strength = 1.0
+shader_parameter/jitter = 0.0
+shader_parameter/jitter_rate = 12.0
+shader_parameter/lit = 0.8999999798832
+shader_parameter/glow = 0.0
+shader_parameter/emission_strength = 1.0
+shader_parameter/matcap_amount = 0.0
+shader_parameter/billboard = 0
+shader_parameter/fog_amount = 0.0
+shader_parameter/fog_color = Color(0.05, 0.06, 0.08, 1)
+shader_parameter/fog_start = 8.0
+shader_parameter/fog_end = 30.0
+shader_parameter/color_bits = 5
+shader_parameter/dither_amount = 1.0
+shader_parameter/cutout = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_6s8xc"]
+render_priority = 0
+shader = ExtResource("2_sv3xi")
+shader_parameter/albedo_tex = ExtResource("2_8rk3l")
+shader_parameter/albedo_color = Color(0.31061712, 0.31061712, 0.3106171, 1)
+shader_parameter/vertex_color_mix = 1.0
+shader_parameter/texture_filter = 0
+shader_parameter/uv_scale = Vector2(0.985, 1.02)
+shader_parameter/uv_offset = Vector2(0, 0)
+shader_parameter/uv_scroll = Vector2(0, 0)
+shader_parameter/affine = 1.0
+shader_parameter/affine_limit = 0.35
+shader_parameter/pixel_size = 3.0
+shader_parameter/snap_strength = 1.0
+shader_parameter/jitter = 0.0
+shader_parameter/jitter_rate = 12.0
+shader_parameter/lit = 0.8999999798832
+shader_parameter/glow = 0.0
+shader_parameter/emission_strength = 1.0
+shader_parameter/matcap_amount = 0.0
+shader_parameter/billboard = 0
+shader_parameter/fog_amount = 0.0
+shader_parameter/fog_color = Color(0.05, 0.06, 0.08, 1)
+shader_parameter/fog_start = 8.0
+shader_parameter/fog_end = 30.0
+shader_parameter/color_bits = 5
+shader_parameter/dither_amount = 1.0
+shader_parameter/cutout = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_db2nf"]
+render_priority = 0
+shader = ExtResource("2_sv3xi")
+shader_parameter/albedo_tex = ExtResource("2_8rk3l")
+shader_parameter/albedo_color = Color(0.7792914, 0.7792914, 0.7792913, 1)
+shader_parameter/vertex_color_mix = 1.0
+shader_parameter/texture_filter = 0
+shader_parameter/uv_scale = Vector2(0.995, 0.82)
+shader_parameter/uv_offset = Vector2(0, 0)
+shader_parameter/uv_scroll = Vector2(0, 0)
+shader_parameter/affine = 1.0
+shader_parameter/affine_limit = 0.35
+shader_parameter/pixel_size = 3.0
+shader_parameter/snap_strength = 1.0
+shader_parameter/jitter = 0.0
+shader_parameter/jitter_rate = 12.0
+shader_parameter/lit = 0.8999999798832
+shader_parameter/glow = 0.0
+shader_parameter/emission_strength = 1.0
+shader_parameter/matcap_amount = 0.0
+shader_parameter/billboard = 0
+shader_parameter/fog_amount = 0.0
+shader_parameter/fog_color = Color(0.05, 0.06, 0.08, 1)
+shader_parameter/fog_start = 8.0
+shader_parameter/fog_end = 30.0
+shader_parameter/color_bits = 5
+shader_parameter/dither_amount = 1.0
+shader_parameter/cutout = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_hnp5r"]
+render_priority = 0
+shader = ExtResource("2_sv3xi")
+shader_parameter/albedo_tex = ExtResource("2_8rk3l")
+shader_parameter/albedo_color = Color(0.3254411, 0.32544085, 0.3254407, 1)
+shader_parameter/vertex_color_mix = 1.0
+shader_parameter/texture_filter = 0
+shader_parameter/uv_scale = Vector2(0.995, 0.82)
+shader_parameter/uv_offset = Vector2(0, 0)
+shader_parameter/uv_scroll = Vector2(0, 0)
+shader_parameter/affine = 1.0
+shader_parameter/affine_limit = 0.35
+shader_parameter/pixel_size = 3.0
+shader_parameter/snap_strength = 1.0
+shader_parameter/jitter = 0.0
+shader_parameter/jitter_rate = 12.0
+shader_parameter/lit = 0.8999999798832
+shader_parameter/glow = 0.0
+shader_parameter/emission_strength = 1.0
+shader_parameter/matcap_amount = 0.0
+shader_parameter/billboard = 0
+shader_parameter/fog_amount = 0.0
+shader_parameter/fog_color = Color(0.05, 0.06, 0.08, 1)
+shader_parameter/fog_start = 8.0
+shader_parameter/fog_end = 30.0
+shader_parameter/color_bits = 5
+shader_parameter/dither_amount = 1.0
+shader_parameter/cutout = 0.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_db2nf"]
+albedo_color = Color(0.5211406, 0.5211406, 0.5211405, 1)
+albedo_texture = ExtResource("2_xpmk8")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(0.61, 0.8, 0.645)
+
+[node name="psx_prop_stove_01" unique_id=997154042 instance=ExtResource("1_5aulb")]
+
+[node name="Body" parent="psx_prop_stove_01" parent_id_path=PackedInt32Array(783609938) index="0" unique_id=159977228]
+material_override = SubResource("ShaderMaterial_1qfwr")
+
+[node name="Cooktop" parent="psx_prop_stove_01" parent_id_path=PackedInt32Array(783609938) index="1" unique_id=1759699552]
+material_override = SubResource("ShaderMaterial_1qfwr")
+
+[node name="Burner_-0_165_-0_15" parent="psx_prop_stove_01" parent_id_path=PackedInt32Array(783609938) index="2" unique_id=1345346470]
+material_override = SubResource("ShaderMaterial_nkuxy")
+
+[node name="Burner_-0_165_0_15" parent="psx_prop_stove_01" parent_id_path=PackedInt32Array(783609938) index="3" unique_id=1820235473]
+material_override = SubResource("ShaderMaterial_nkuxy")
+
+[node name="Burner_0_165_-0_15" parent="psx_prop_stove_01" parent_id_path=PackedInt32Array(783609938) index="4" unique_id=4443998]
+material_override = SubResource("ShaderMaterial_nkuxy")
+
+[node name="Burner_0_165_0_15" parent="psx_prop_stove_01" parent_id_path=PackedInt32Array(783609938) index="5" unique_id=1270388452]
+material_override = SubResource("ShaderMaterial_nkuxy")
+
+[node name="Control_-0_19" parent="psx_prop_stove_01" parent_id_path=PackedInt32Array(783609938) index="6" unique_id=1732185310]
+material_override = SubResource("ShaderMaterial_6s8xc")
+
+[node name="Control_-0_06" parent="psx_prop_stove_01" parent_id_path=PackedInt32Array(783609938) index="7" unique_id=1862164192]
+material_override = SubResource("ShaderMaterial_6s8xc")
+
+[node name="Control_0_07" parent="psx_prop_stove_01" parent_id_path=PackedInt32Array(783609938) index="8" unique_id=354101907]
+material_override = SubResource("ShaderMaterial_6s8xc")
+
+[node name="Control_0_2" parent="psx_prop_stove_01" parent_id_path=PackedInt32Array(783609938) index="9" unique_id=82174263]
+material_override = SubResource("ShaderMaterial_6s8xc")
+
+[node name="OvenDoor" parent="psx_prop_stove_01/OvenDoor_hinge" parent_id_path=PackedInt32Array(188891115) index="0" unique_id=1225675242]
+material_override = SubResource("ShaderMaterial_db2nf")
+
+[node name="OvenWindow" parent="psx_prop_stove_01/OvenDoor_hinge" parent_id_path=PackedInt32Array(188891115) index="1" unique_id=1385286315]
+material_override = SubResource("ShaderMaterial_hnp5r")
+
+[node name="OvenHandle" parent="psx_prop_stove_01/OvenDoor_hinge" parent_id_path=PackedInt32Array(188891115) index="2" unique_id=733801703]
+material_override = SubResource("StandardMaterial3D_db2nf")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1" unique_id=677737646]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=689120899]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
+shape = SubResource("BoxShape3D_g4v7s")

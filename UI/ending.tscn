@@ -1,0 +1,95 @@
+[gd_scene format=3 uid="uid://7ilwcyn1bmcx"]
+
+[ext_resource type="Script" uid="uid://dj83oan7wtaba" path="res://scripts/ending.gd" id="1_cjwsx"]
+[ext_resource type="FontFile" uid="uid://jdsqovx0pcwh" path="res://UI/VT323-Regular.ttf" id="2_oe51r"]
+
+[sub_resource type="Animation" id="Animation_l60wv"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/RichTextLabel:text")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": ["[center]RESTARTING THE SIMULATION"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CanvasLayer/RichTextLabel:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_8wgxk"]
+resource_name = "FADE"
+length = 7.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/RichTextLabel:text")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.36, 0.51, 0.72, 0.92, 1.08, 1.23, 1.42, 1.62, 1.78, 1.93, 2.11, 2.31, 2.4699998, 2.62, 2.82, 3.02, 3.1799998, 3.33, 3.55, 3.75, 3.9099998, 4.06, 4.33, 4.5299997, 4.69, 4.84, 5.05, 5.25, 5.4100003, 5.5600004, 5.75, 5.95, 6.11, 6.26, 6.44, 6.64, 6.8, 6.95),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": ["[center]RESTARTING THE SIMULATION", "[center]RESTARTING THE SIMULATION.", "[center]RESTARTING THE SIMULATION..", "[center]RESTARTING THE SIMULATION...", "[center]RESTARTING THE SIMULATION", "[center]RESTARTING THE SIMULATION.", "[center]RESTARTING THE SIMULATION..", "[center]RESTARTING THE SIMULATION...", "[center]RESTARTING THE SIMULATION", "[center]RESTARTING THE SIMULATION.", "[center]RESTARTING THE SIMULATION..", "[center]RESTARTING THE SIMULATION...", "[center]RESTARTING THE SIMULATION", "[center]RESTARTING THE SIMULATION.", "[center]RESTARTING THE SIMULATION..", "[center]RESTARTING THE SIMULATION...", "[center]RESTARTING THE SIMULATION", "[center]RESTARTING THE SIMULATION.", "[center]RESTARTING THE SIMULATION..", "[center]RESTARTING THE SIMULATION...", "[center]RESTARTING THE SIMULATION", "[center]RESTARTING THE SIMULATION.", "[center]RESTARTING THE SIMULATION..", "[center]RESTARTING THE SIMULATION...", "[center]RESTARTING THE SIMULATION", "[center]RESTARTING THE SIMULATION.", "[center]RESTARTING THE SIMULATION..", "[center]RESTARTING THE SIMULATION...", "[center]RESTARTING THE SIMULATION", "[center]RESTARTING THE SIMULATION.", "[center]RESTARTING THE SIMULATION..", "[center]RESTARTING THE SIMULATION...", "[center]RESTARTING THE SIMULATION", "[center]RESTARTING THE SIMULATION.", "[center]RESTARTING THE SIMULATION..", "[center]RESTARTING THE SIMULATION...", "[center]RESTARTING THE SIMULATION", "[center]RESTARTING THE SIMULATION.", "[center]RESTARTING THE SIMULATION..", "[center]RESTARTING THE SIMULATION..."]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CanvasLayer/RichTextLabel:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.81, 2.9333334, 5.5666666, 7),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_two12"]
+_data = {
+&"RESET": SubResource("Animation_l60wv"),
+&"fade": SubResource("Animation_8wgxk")
+}
+
+[node name="ending" type="Control" unique_id=1737072559]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_cjwsx")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=762490679]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=430110986]
+offset_right = 1159.0
+offset_bottom = 659.0
+color = Color(0, 0, 0, 1)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer" unique_id=412223774]
+modulate = Color(1, 1, 1, 0)
+offset_left = -2.0
+offset_top = 266.0
+offset_right = 1157.0
+offset_bottom = 653.0
+theme_override_fonts/normal_font = ExtResource("2_oe51r")
+theme_override_font_sizes/normal_font_size = 50
+bbcode_enabled = true
+text = "[center]RESTARTING THE SIMULATION"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=28614470]
+libraries/ = SubResource("AnimationLibrary_two12")

@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://dgrj65h6yd1nt"]
+
+[ext_resource type="PackedScene" uid="uid://dhgar5n4xf8cq" path="res://assets/Props/Kitchen/psx_prop_kitchen_chair_01.fbx" id="1_ax2ee"]
+[ext_resource type="Texture2D" uid="uid://dxfti4qlwf6c7" path="res://materials/textures/psx_house_f_wood_01.png" id="2_8q5dc"]
+[ext_resource type="Shader" uid="uid://b2hn7ewgtbfvj" path="res://addons/psx_shader/shaders/psx.gdshader" id="2_ax2ee"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8q5dc"]
+render_priority = 0
+shader = ExtResource("2_ax2ee")
+shader_parameter/albedo_tex = ExtResource("2_8q5dc")
+shader_parameter/albedo_color = Color(1, 1, 1, 1)
+shader_parameter/vertex_color_mix = 1.0
+shader_parameter/texture_filter = 0
+shader_parameter/uv_scale = Vector2(0.8, 0.325)
+shader_parameter/uv_offset = Vector2(0, 0)
+shader_parameter/uv_scroll = Vector2(0, 0)
+shader_parameter/affine = 1.0
+shader_parameter/affine_limit = 0.35
+shader_parameter/pixel_size = 3.0
+shader_parameter/snap_strength = 1.0
+shader_parameter/jitter = 0.0
+shader_parameter/jitter_rate = 12.0
+shader_parameter/lit = 0.8999999798832
+shader_parameter/glow = 0.0
+shader_parameter/emission_strength = 1.0
+shader_parameter/matcap_amount = 0.0
+shader_parameter/billboard = 0
+shader_parameter/fog_amount = 0.0
+shader_parameter/fog_color = Color(0.05, 0.06, 0.08, 1)
+shader_parameter/fog_start = 8.0
+shader_parameter/fog_end = 30.0
+shader_parameter/color_bits = 5
+shader_parameter/dither_amount = 1.0
+shader_parameter/cutout = 0.0
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(0.61, 0.95, 0.435)
+
+[node name="psx_prop_kitchen_chair_01" unique_id=1268239425 instance=ExtResource("1_ax2ee")]
+
+[node name="Seat" parent="psx_prop_kitchen_chair_01" parent_id_path=PackedInt32Array(492417426) index="0" unique_id=1353787783]
+material_override = SubResource("ShaderMaterial_8q5dc")
+
+[node name="Leg_-0_177_-0_165" parent="psx_prop_kitchen_chair_01" parent_id_path=PackedInt32Array(492417426) index="1" unique_id=1915073642]
+material_override = SubResource("ShaderMaterial_8q5dc")
+
+[node name="Leg_-0_177_0_165" parent="psx_prop_kitchen_chair_01" parent_id_path=PackedInt32Array(492417426) index="2" unique_id=292299275]
+material_override = SubResource("ShaderMaterial_8q5dc")
+
+[node name="BackPost_-0_177" parent="psx_prop_kitchen_chair_01" parent_id_path=PackedInt32Array(492417426) index="3" unique_id=1879989601]
+material_override = SubResource("ShaderMaterial_8q5dc")
+
+[node name="Leg_0_177_-0_165" parent="psx_prop_kitchen_chair_01" parent_id_path=PackedInt32Array(492417426) index="4" unique_id=1277125902]
+material_override = SubResource("ShaderMaterial_8q5dc")
+
+[node name="Leg_0_177_0_165" parent="psx_prop_kitchen_chair_01" parent_id_path=PackedInt32Array(492417426) index="5" unique_id=1451624585]
+material_override = SubResource("ShaderMaterial_8q5dc")
+
+[node name="BackPost_0_177" parent="psx_prop_kitchen_chair_01" parent_id_path=PackedInt32Array(492417426) index="6" unique_id=742813657]
+material_override = SubResource("ShaderMaterial_8q5dc")
+
+[node name="BackSlat_0_72" parent="psx_prop_kitchen_chair_01" parent_id_path=PackedInt32Array(492417426) index="7" unique_id=93523616]
+material_override = SubResource("ShaderMaterial_8q5dc")
+
+[node name="BackSlat_0_88" parent="psx_prop_kitchen_chair_01" parent_id_path=PackedInt32Array(492417426) index="8" unique_id=1992821093]
+material_override = SubResource("ShaderMaterial_8q5dc")
+
+[node name="Brace_-0_14" parent="psx_prop_kitchen_chair_01" parent_id_path=PackedInt32Array(492417426) index="9" unique_id=1693213603]
+material_override = SubResource("ShaderMaterial_8q5dc")
+
+[node name="Brace_0_14" parent="psx_prop_kitchen_chair_01" parent_id_path=PackedInt32Array(492417426) index="10" unique_id=876453249]
+material_override = SubResource("ShaderMaterial_8q5dc")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1" unique_id=1518618603]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=782813624]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.545, 0)
+shape = SubResource("BoxShape3D_g4v7s")

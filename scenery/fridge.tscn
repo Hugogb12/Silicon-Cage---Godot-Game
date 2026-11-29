@@ -1,0 +1,150 @@
+[gd_scene format=3 uid="uid://bfem64slcjy38"]
+
+[ext_resource type="PackedScene" uid="uid://b8fm00p1laht1" path="res://assets/Props/Kitchen/psx_prop_refrigerator_01.fbx" id="1_ra3id"]
+[ext_resource type="Shader" uid="uid://b2hn7ewgtbfvj" path="res://addons/psx_shader/shaders/psx.gdshader" id="2_38jc7"]
+[ext_resource type="Texture2D" uid="uid://c3kvpae41vife" path="res://materials/textures/psx_house_fridge_enamel_01.png" id="2_qdk3k"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_6w6l5"]
+render_priority = 0
+shader = ExtResource("2_38jc7")
+shader_parameter/albedo_tex = ExtResource("2_qdk3k")
+shader_parameter/albedo_color = Color(1, 1, 1, 1)
+shader_parameter/vertex_color_mix = 1.0
+shader_parameter/texture_filter = 0
+shader_parameter/uv_scale = Vector2(1.01, 1.01)
+shader_parameter/uv_offset = Vector2(0, 0)
+shader_parameter/uv_scroll = Vector2(0, 0)
+shader_parameter/affine = 1.0
+shader_parameter/affine_limit = 0.35
+shader_parameter/pixel_size = 3.0
+shader_parameter/snap_strength = 1.0
+shader_parameter/jitter = 0.0
+shader_parameter/jitter_rate = 12.0
+shader_parameter/lit = 0.8999999798832
+shader_parameter/glow = 0.0
+shader_parameter/emission_strength = 1.0
+shader_parameter/matcap_amount = 0.0
+shader_parameter/billboard = 0
+shader_parameter/fog_amount = 0.0
+shader_parameter/fog_color = Color(0.05, 0.06, 0.08, 1)
+shader_parameter/fog_start = 8.0
+shader_parameter/fog_end = 30.0
+shader_parameter/color_bits = 5
+shader_parameter/dither_amount = 1.0
+shader_parameter/cutout = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4mmmb"]
+render_priority = 0
+shader = ExtResource("2_38jc7")
+shader_parameter/albedo_tex = ExtResource("2_qdk3k")
+shader_parameter/albedo_color = Color(1, 1, 1, 1)
+shader_parameter/vertex_color_mix = 1.0
+shader_parameter/texture_filter = 0
+shader_parameter/uv_scale = Vector2(1, 0.985)
+shader_parameter/uv_offset = Vector2(0, 0)
+shader_parameter/uv_scroll = Vector2(0, 0)
+shader_parameter/affine = 1.0
+shader_parameter/affine_limit = 0.35
+shader_parameter/pixel_size = 3.0
+shader_parameter/snap_strength = 1.0
+shader_parameter/jitter = 0.0
+shader_parameter/jitter_rate = 12.0
+shader_parameter/lit = 0.8999999798832
+shader_parameter/glow = 0.0
+shader_parameter/emission_strength = 1.0
+shader_parameter/matcap_amount = 0.0
+shader_parameter/billboard = 0
+shader_parameter/fog_amount = 0.0
+shader_parameter/fog_color = Color(0.05, 0.06, 0.08, 1)
+shader_parameter/fog_start = 8.0
+shader_parameter/fog_end = 30.0
+shader_parameter/color_bits = 5
+shader_parameter/dither_amount = 1.0
+shader_parameter/cutout = 0.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_38jc7"]
+albedo_color = Color(0.5251013, 0.5251013, 0.5251013, 1)
+albedo_texture = ExtResource("2_qdk3k")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_voile"]
+render_priority = 0
+shader = ExtResource("2_38jc7")
+shader_parameter/albedo_tex = ExtResource("2_qdk3k")
+shader_parameter/albedo_color = Color(1, 1, 1, 1)
+shader_parameter/vertex_color_mix = 1.0
+shader_parameter/texture_filter = 0
+shader_parameter/uv_scale = Vector2(0.995, 1.02)
+shader_parameter/uv_offset = Vector2(0, 0)
+shader_parameter/uv_scroll = Vector2(0, 0)
+shader_parameter/affine = 1.0
+shader_parameter/affine_limit = 0.35
+shader_parameter/pixel_size = 3.0
+shader_parameter/snap_strength = 1.0
+shader_parameter/jitter = 0.0
+shader_parameter/jitter_rate = 12.0
+shader_parameter/lit = 0.8999999798832
+shader_parameter/glow = 0.0
+shader_parameter/emission_strength = 1.0
+shader_parameter/matcap_amount = 0.0
+shader_parameter/billboard = 0
+shader_parameter/fog_amount = 0.0
+shader_parameter/fog_color = Color(0.05, 0.06, 0.08, 1)
+shader_parameter/fog_start = 8.0
+shader_parameter/fog_end = 30.0
+shader_parameter/color_bits = 5
+shader_parameter/dither_amount = 1.0
+shader_parameter/cutout = 0.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vjtdm"]
+albedo_color = Color(0.45840502, 0.45840508, 0.45840502, 1)
+albedo_texture = ExtResource("2_qdk3k")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(0.68, 1.75, 0.705)
+
+[node name="psx_prop_refrigerator_01" unique_id=817454933 instance=ExtResource("1_ra3id")]
+
+[node name="ShellSide_-0_315" parent="psx_prop_refrigerator_01" parent_id_path=PackedInt32Array(1782941357) index="0" unique_id=1966159557]
+material_override = SubResource("ShaderMaterial_6w6l5")
+
+[node name="ShellSide_0_315" parent="psx_prop_refrigerator_01" parent_id_path=PackedInt32Array(1782941357) index="1" unique_id=1750468767]
+material_override = SubResource("ShaderMaterial_6w6l5")
+
+[node name="ShellBack" parent="psx_prop_refrigerator_01" parent_id_path=PackedInt32Array(1782941357) index="2" unique_id=168639665]
+material_override = SubResource("ShaderMaterial_6w6l5")
+
+[node name="ShellCap_0_025" parent="psx_prop_refrigerator_01" parent_id_path=PackedInt32Array(1782941357) index="3" unique_id=2131347821]
+material_override = SubResource("ShaderMaterial_6w6l5")
+
+[node name="ShellCap_1_755" parent="psx_prop_refrigerator_01" parent_id_path=PackedInt32Array(1782941357) index="4" unique_id=96276575]
+material_override = SubResource("ShaderMaterial_6w6l5")
+
+[node name="InteriorBack" parent="psx_prop_refrigerator_01" parent_id_path=PackedInt32Array(1782941357) index="5" unique_id=165185760]
+material_override = SubResource("ShaderMaterial_6w6l5")
+
+[node name="Shelf_0_4" parent="psx_prop_refrigerator_01" parent_id_path=PackedInt32Array(1782941357) index="6" unique_id=22958023]
+material_override = SubResource("ShaderMaterial_6w6l5")
+
+[node name="Shelf_0_8" parent="psx_prop_refrigerator_01" parent_id_path=PackedInt32Array(1782941357) index="7" unique_id=1370786664]
+material_override = SubResource("ShaderMaterial_6w6l5")
+
+[node name="Shelf_1_15" parent="psx_prop_refrigerator_01" parent_id_path=PackedInt32Array(1782941357) index="8" unique_id=924238113]
+material_override = SubResource("ShaderMaterial_6w6l5")
+
+[node name="MainDoor" parent="psx_prop_refrigerator_01/MainDoor_hinge" parent_id_path=PackedInt32Array(1713743639) index="0" unique_id=2012553135]
+material_override = SubResource("ShaderMaterial_4mmmb")
+
+[node name="DoorHandle" parent="psx_prop_refrigerator_01/MainDoor_hinge" parent_id_path=PackedInt32Array(1713743639) index="1" unique_id=329694246]
+material_override = SubResource("StandardMaterial3D_38jc7")
+
+[node name="FreezerDoor" parent="psx_prop_refrigerator_01/Freezer_hinge" parent_id_path=PackedInt32Array(1157464601) index="0" unique_id=1276008298]
+material_override = SubResource("ShaderMaterial_voile")
+
+[node name="FreezerHandle" parent="psx_prop_refrigerator_01/Freezer_hinge" parent_id_path=PackedInt32Array(1157464601) index="1" unique_id=1137713545]
+material_override = SubResource("StandardMaterial3D_vjtdm")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1" unique_id=1663010130]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=235333142]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.985, 0)
+shape = SubResource("BoxShape3D_g4v7s")

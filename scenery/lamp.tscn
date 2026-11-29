@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://dgeubco5kighh"]
+
+[ext_resource type="PackedScene" uid="uid://cay8mlm0ol86i" path="res://assets/Props/Kitchen/psx_prop_ceiling_lamp_01.fbx" id="1_nndxe"]
+[ext_resource type="Texture2D" uid="uid://chvx5ikmlc3ba" path="res://materials/textures/psx_house_lamp_glass_01.png" id="2_w4qcr"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vd3lh"]
+albedo_texture = ExtResource("2_w4qcr")
+emission_enabled = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e2i7s"]
+albedo_texture = ExtResource("2_w4qcr")
+
+[node name="psx_prop_ceiling_lamp_01" unique_id=1079821563 instance=ExtResource("1_nndxe")]
+
+[node name="Shade" parent="psx_prop_ceiling_lamp_01" parent_id_path=PackedInt32Array(1973021546) index="0" unique_id=1426474491]
+material_override = SubResource("StandardMaterial3D_vd3lh")
+
+[node name="Cord" parent="psx_prop_ceiling_lamp_01" parent_id_path=PackedInt32Array(1973021546) index="2" unique_id=1925932102]
+material_override = SubResource("StandardMaterial3D_e2i7s")
+
+[node name="CeilingRose" parent="psx_prop_ceiling_lamp_01" parent_id_path=PackedInt32Array(1973021546) index="3" unique_id=208489892]
+material_override = SubResource("StandardMaterial3D_e2i7s")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." index="1" unique_id=130750281]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.78089166, 0)
+light_color = Color(1, 0.6140528, 0.5559343, 1)
+light_energy = 10.0
+shadow_enabled = true
+shadow_opacity = 0.45
+omni_range = 7.083329

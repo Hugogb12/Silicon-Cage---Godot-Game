@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://babm06hvllskk"]
+
+[ext_resource type="Script" uid="uid://btywcbufje8f" path="res://addons/psx_shader/example/demo.gd" id="1"]
+[ext_resource type="Material" uid="uid://cohplbe3s058l" path="res://addons/psx_shader/psx_material.tres" id="2_a7s7e"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_g4v7s"]
+
+[node name="Demo" type="Node3D" unique_id=244538974]
+script = ExtResource("1")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1721833154]
+material_override = ExtResource("2_a7s7e")
+mesh = SubResource("BoxMesh_g4v7s")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1987900126]

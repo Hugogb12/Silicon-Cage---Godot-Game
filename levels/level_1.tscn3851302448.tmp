@@ -1,0 +1,256 @@
+[gd_scene format=3 uid="uid://ddji8bvobde5e"]
+
+[ext_resource type="Texture2D" uid="uid://3kuh0viylm4o" path="res://icon.svg" id="1_vn7o3"]
+[ext_resource type="PackedScene" uid="uid://b7d8rfjwloyv" path="res://player/player.tscn" id="2_jirdo"]
+[ext_resource type="PackedScene" uid="uid://duhg3w60ji3r6" path="res://scenery/house.tscn" id="3_bt44k"]
+[ext_resource type="PackedScene" uid="uid://cghnpca5luuo7" path="res://scenery/destination.tscn" id="12_nmsli"]
+[ext_resource type="PackedScene" uid="uid://bbu1rq0jcbe8u" path="res://player/enemy.tscn" id="13_betor"]
+[ext_resource type="PackedScene" uid="uid://dgeubco5kighh" path="res://scenery/lamp.tscn" id="14_bgw3c"]
+[ext_resource type="PackedScene" uid="uid://d0k0k15fcmcsq" path="res://scenery/light_sw.tscn" id="15_bgw3c"]
+[ext_resource type="PackedScene" uid="uid://dmajefngbbecp" path="res://scenery/robot.tscn" id="19_7nvrk"]
+[ext_resource type="Shader" uid="uid://bt2p8ypq61i2x" path="res://addons/psx_shader/shaders/psx_screen.gdshader" id="28_voubc"]
+[ext_resource type="Shader" uid="uid://b2hn7ewgtbfvj" path="res://addons/psx_shader/shaders/psx.gdshader" id="30_06ecp"]
+[ext_resource type="Texture2D" uid="uid://cvssjovc3xgsq" path="res://materials/textures/Concrete031.png" id="31_ohjdc"]
+[ext_resource type="PackedScene" uid="uid://c63vbwcaq8dka" path="res://scenery/card.tscn" id="32_ohjdc"]
+[ext_resource type="PackedScene" uid="uid://cq4sinrrqougt" path="res://scenery/door_basement.tscn" id="33_e5brb"]
+
+[sub_resource type="Gradient" id="Gradient_jkxa6"]
+offsets = PackedFloat32Array(0.9692308, 0.9846154, 0.99230766, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0.63846153, 0.63846153, 0.63846153, 1, 0.8076923, 0.8076923, 0.8076923, 1, 0.049660854, 0.23960763, 0.4335065, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_7nvrk"]
+offset = Vector3(58.3, -163.75, 0)
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_oqlok"]
+noise = SubResource("FastNoiseLite_7nvrk")
+color_ramp = SubResource("Gradient_jkxa6")
+seamless = true
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_oqlok"]
+sky_top_color = Color(0, 0, 0, 1)
+sky_horizon_color = Color(0, 0, 0, 1)
+sky_cover = SubResource("NoiseTexture2D_oqlok")
+
+[sub_resource type="Sky" id="Sky_7nvrk"]
+sky_material = SubResource("ProceduralSkyMaterial_oqlok")
+
+[sub_resource type="Environment" id="Environment_jkxa6"]
+background_mode = 2
+sky = SubResource("Sky_7nvrk")
+ambient_light_energy = 16.0
+tonemap_mode = 3
+tonemap_exposure = 0.5
+ssao_enabled = true
+ssao_radius = 25.05
+ssao_intensity = 16.0
+ssao_power = 32.785004
+ssao_light_affect = 1.0
+sdfgi_enabled = true
+glow_enabled = true
+glow_intensity = 0.5
+glow_strength = 0.75
+glow_bloom = 1.0
+glow_blend_mode = 2
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0, 0, 0, 1)
+fog_light_energy = 16.0
+fog_density = 1.0
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.0
+volumetric_fog_temporal_reprojection_enabled = false
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(15, 1, 15)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_57e5w"]
+albedo_texture = ExtResource("1_vn7o3")
+uv1_scale = Vector3(3, 2, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_g4v7s"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4knja"]
+shader = ExtResource("28_voubc")
+shader_parameter/screen_amount = 1.0
+shader_parameter/screen_pixel_size = 3.0
+shader_parameter/screen_color_bits = 5
+shader_parameter/screen_dither = 1.0
+shader_parameter/grain = 0.0249999994412
+shader_parameter/vignette = 0.47999998927104
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_e5brb"]
+render_priority = 0
+shader = ExtResource("30_06ecp")
+shader_parameter/albedo_tex = ExtResource("31_ohjdc")
+shader_parameter/albedo_color = Color(1, 0.32920846, 0.32005042, 1)
+shader_parameter/vertex_color_mix = 1.0
+shader_parameter/texture_filter = 0
+shader_parameter/uv_scale = Vector2(1.75, 2.75)
+shader_parameter/uv_offset = Vector2(0, 0)
+shader_parameter/uv_scroll = Vector2(0.2, 0.2)
+shader_parameter/affine = 1.0
+shader_parameter/affine_limit = 4.0000000596048
+shader_parameter/pixel_size = 3.0
+shader_parameter/snap_strength = 1.0
+shader_parameter/jitter = 0.0
+shader_parameter/jitter_rate = 12.0
+shader_parameter/lit = 0.8999999798832
+shader_parameter/glow = 0.0
+shader_parameter/emission_strength = 1.0
+shader_parameter/matcap_amount = 0.0
+shader_parameter/billboard = 0
+shader_parameter/fog_amount = 0.0
+shader_parameter/fog_color = Color(0.05, 0.06, 0.08, 1)
+shader_parameter/fog_start = 8.0
+shader_parameter/fog_end = 30.0
+shader_parameter/color_bits = 5
+shader_parameter/dither_amount = 1.0
+shader_parameter/cutout = 0.0
+
+[sub_resource type="BoxMesh" id="BoxMesh_yf5fn"]
+
+[node name="level1" type="Node3D" unique_id=185508466]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2132220362]
+environment = SubResource("Environment_jkxa6")
+
+[node name="floor" type="StaticBody3D" parent="." unique_id=775005821]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="floor" unique_id=385130887]
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="floor" unique_id=193305948]
+transform = Transform3D(15, 0, 0, 0, 1, 0, 0, 0, 15, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_57e5w")
+mesh = SubResource("BoxMesh_g4v7s")
+
+[node name="player" parent="." unique_id=1145756404 instance=ExtResource("2_jirdo")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 7.9581194, 1.6028825, -12.240279)
+
+[node name="house" parent="." unique_id=1641842305 instance=ExtResource("3_bt44k")]
+
+[node name="main_model" parent="." unique_id=1833545638 instance=ExtResource("19_7nvrk")]
+transform = Transform3D(1.4, 0, 0, 0, 1.4, 0, 0, 0, 1.4, 2.0531092, 0.65384406, -38.261852)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=505081516]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1047848730]
+material = SubResource("ShaderMaterial_4knja")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=718946813]
+transform = Transform3D(2.025, 0, 0, 0, 3.27, 0, 0, 0, 1, 0.19576967, 2.2976809, -7.2741404)
+material_override = SubResource("ShaderMaterial_e5brb")
+mesh = SubResource("BoxMesh_yf5fn")
+
+[node name="card" parent="." unique_id=859598833 instance=ExtResource("32_ohjdc")]
+transform = Transform3D(4.946, 0, 0, 0, 4.946, 0, 0, 0, 4.946, 8.434999, 1.5809205, -24.391764)
+
+[node name="Cube" parent="card" index="0" unique_id=1458591160]
+transform = Transform3D(2.2563753, -2.3783267e-07, -1.4613157e-16, 0, 1.1891633e-07, -0.03824061, -1.972586e-07, -2.7204885, -1.6715502e-09, 0, 0, 0)
+
+[node name="card2" parent="." unique_id=1300060944 instance=ExtResource("32_ohjdc")]
+transform = Transform3D(4.946, 0, 0, 0, 4.946, 0, 0, 0, 4.946, -0.54118776, 0.7102197, -12.042564)
+
+[node name="Cube" parent="card2" index="0" unique_id=1458591160]
+transform = Transform3D(2.2563753, -2.3783267e-07, -1.4613157e-16, 0, 1.1891633e-07, -0.03824061, -1.972586e-07, -2.7204885, -1.6715502e-09, 0, 0, 0)
+
+[node name="card" parent="card2" index="1" unique_id=1401144668]
+target_document_name = "document_ui2"
+
+[node name="lights" type="Node3D" parent="." unique_id=1755273572]
+
+[node name="light_sw" parent="lights" unique_id=1457464978 node_paths=PackedStringArray("light_bulb") instance=ExtResource("15_bgw3c")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.0911863, 2.2267704, -20.502953)
+light_bulb = NodePath("../psx_prop_ceiling_lamp_08")
+
+[node name="light_sw6" parent="lights" unique_id=324730607 node_paths=PackedStringArray("light_bulb") instance=ExtResource("15_bgw3c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.101381, 2.2267704, -17.313015)
+light_bulb = NodePath("../psx_prop_ceiling_lamp_02")
+
+[node name="light_sw7" parent="lights" unique_id=1471350932 node_paths=PackedStringArray("light_bulb") instance=ExtResource("15_bgw3c")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6.954565, 2.2267704, -20.659546)
+light_bulb = NodePath("../psx_prop_ceiling_lamp_03")
+
+[node name="light_sw8" parent="lights" unique_id=494474524 node_paths=PackedStringArray("light_bulb") instance=ExtResource("15_bgw3c")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -1.3598332, 2.2267704, -37.71194)
+light_bulb = NodePath("../psx_prop_ceiling_lamp_06")
+
+[node name="light_sw9" parent="lights" unique_id=960169287 node_paths=PackedStringArray("light_bulb") instance=ExtResource("15_bgw3c")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 5.0323462, 2.2267704, -30.87942)
+light_bulb = NodePath("../psx_prop_ceiling_lamp_05")
+
+[node name="light_sw10" parent="lights" unique_id=260436441 node_paths=PackedStringArray("light_bulb") instance=ExtResource("15_bgw3c")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 9.975215, 2.2267704, -30.87942)
+light_bulb = NodePath("../psx_prop_ceiling_lamp_04")
+
+[node name="light_sw4" parent="lights" unique_id=1953605811 node_paths=PackedStringArray("light_bulb") instance=ExtResource("15_bgw3c")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -4.238449, 2.2267704, -12.77955)
+light_bulb = NodePath("../psx_prop_ceiling_lamp_09")
+
+[node name="light_sw5" parent="lights" unique_id=1307341278 node_paths=PackedStringArray("light_bulb") instance=ExtResource("15_bgw3c")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2.2313251, 2.2267704, -7.8089643)
+light_bulb = NodePath("../psx_prop_ceiling_lamp_07")
+
+[node name="light_sw3" parent="lights" unique_id=1291452091 node_paths=PackedStringArray("light_bulb") instance=ExtResource("15_bgw3c")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -3.7051523, 2.2267704, -11.750088)
+light_bulb = NodePath("../psx_prop_ceiling_lamp_10")
+
+[node name="light_sw2" parent="lights" unique_id=85828312 node_paths=PackedStringArray("light_bulb") instance=ExtResource("15_bgw3c")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -1.4605973, 2.2267704, -23.504053)
+light_bulb = NodePath("../psx_prop_ceiling_lamp_01")
+
+[node name="psx_prop_ceiling_lamp_01" parent="lights" unique_id=1079821563 instance=ExtResource("14_bgw3c")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -5.3470173, 3.977828, -23.619589)
+
+[node name="psx_prop_ceiling_lamp_02" parent="lights" unique_id=831902783 instance=ExtResource("14_bgw3c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.131834, 4.62442, -13.166538)
+
+[node name="psx_prop_ceiling_lamp_03" parent="lights" unique_id=1158663853 instance=ExtResource("14_bgw3c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.329035, 4.62442, -23.736742)
+
+[node name="psx_prop_ceiling_lamp_04" parent="lights" unique_id=656647014 instance=ExtResource("14_bgw3c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.992718, 4.62442, -35.108173)
+
+[node name="psx_prop_ceiling_lamp_05" parent="lights" unique_id=835337219 instance=ExtResource("14_bgw3c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.607624, 4.62442, -35.108173)
+
+[node name="psx_prop_ceiling_lamp_06" parent="lights" unique_id=1549715599 instance=ExtResource("14_bgw3c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.68915, 4.62442, -35.14248)
+
+[node name="psx_prop_ceiling_lamp_09" parent="lights" unique_id=349456575 instance=ExtResource("14_bgw3c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.367133, 4.62442, -14.586483)
+
+[node name="psx_prop_ceiling_lamp_10" parent="lights" unique_id=1803117167 instance=ExtResource("14_bgw3c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.9317093, 4.62442, -10.197558)
+
+[node name="psx_prop_ceiling_lamp_07" parent="lights" unique_id=1066057341 instance=ExtResource("14_bgw3c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.44243026, 4.62442, -12.777849)
+
+[node name="psx_prop_ceiling_lamp_08" parent="lights" unique_id=1344127132 instance=ExtResource("14_bgw3c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6868799, 4.62442, -23.319515)
+
+[node name="door_bsmt" parent="." unique_id=1675910007 instance=ExtResource("33_e5brb")]
+transform = Transform3D(-5.2170606e-08, 0, 1.5304985, 0, 1.5, 0, -1.1935244, 0, -6.690021e-08, -7.0139723, 0.6271133, -14.639321)
+
+[node name="destination" parent="." unique_id=1782026586 instance=ExtResource("12_nmsli")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2859938, 1.2802114, -29.315527)
+
+[node name="destination2" parent="." unique_id=774758384 instance=ExtResource("12_nmsli")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.2741156, 1.2802114, -29.315527)
+
+[node name="destination3" parent="." unique_id=1058131141 instance=ExtResource("12_nmsli")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.2741156, 1.2802114, -24.613106)
+
+[node name="enemy" parent="." unique_id=652266332 node_paths=PackedStringArray("patrol_destinations") instance=ExtResource("13_betor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6572249, 1.6681688, -11.511313)
+patrol_destinations = [NodePath("../destination3"), NodePath("../destination2"), NodePath("../destination")]
+
+[editable path="house"]
+[editable path="card"]
+[editable path="card2"]
+[editable path="door_bsmt"]

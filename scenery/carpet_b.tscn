@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://by3l5mcaux846"]
+
+[ext_resource type="PackedScene" uid="uid://d34mjkrmke7y4" path="res://assets/Props/bedroom1/Carpet B.fbx" id="1_8u06y"]
+[ext_resource type="Shader" uid="uid://b2hn7ewgtbfvj" path="res://addons/psx_shader/shaders/psx.gdshader" id="2_7ku1p"]
+[ext_resource type="Texture2D" uid="uid://c3vvtr2ciqsbu" path="res://addons/psx_shader/assets/grass.png" id="3_4g5sk"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_0ptgt"]
+render_priority = 0
+shader = ExtResource("2_7ku1p")
+shader_parameter/albedo_tex = ExtResource("3_4g5sk")
+shader_parameter/albedo_color = Color(0.99999994, 0.29572308, 0.48869288, 1)
+shader_parameter/vertex_color_mix = 1.0
+shader_parameter/texture_filter = 0
+shader_parameter/uv_scale = Vector2(6.37, 9.245)
+shader_parameter/uv_offset = Vector2(0, 0)
+shader_parameter/uv_scroll = Vector2(0, 0)
+shader_parameter/affine = 1.0
+shader_parameter/affine_limit = 4.0000000596048
+shader_parameter/pixel_size = 3.0
+shader_parameter/snap_strength = 1.0
+shader_parameter/jitter = 0.0
+shader_parameter/jitter_rate = 12.0
+shader_parameter/lit = 0.8999999798832
+shader_parameter/glow = 0.0
+shader_parameter/emission_strength = 1.0
+shader_parameter/matcap_amount = 0.0
+shader_parameter/billboard = 0
+shader_parameter/fog_amount = 0.0
+shader_parameter/fog_color = Color(0.05, 0.06, 0.08, 1)
+shader_parameter/fog_start = 8.0
+shader_parameter/fog_end = 30.0
+shader_parameter/color_bits = 5
+shader_parameter/dither_amount = 1.0
+shader_parameter/cutout = 0.0
+
+[node name="Carpet B" unique_id=1658811058 instance=ExtResource("1_8u06y")]
+
+[node name="Carpet B " parent="." index="0" unique_id=1995375617]
+material_override = SubResource("ShaderMaterial_0ptgt")

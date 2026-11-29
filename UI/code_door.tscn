@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://c2xlud7vhxrq5"]
+
+[ext_resource type="Shader" uid="uid://ter0wcwh4v1o" path="res://new_shader.gdshader" id="1_twks3"]
+[ext_resource type="FontFile" uid="uid://jdsqovx0pcwh" path="res://UI/VT323-Regular.ttf" id="2_c5t60"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_g4v7s"]
+shader = ExtResource("1_twks3")
+shader_parameter/alpha = 0.6450000306375
+shader_parameter/inner_radius = 0.0
+shader_parameter/outer_radius = 1.0
+
+[node name="code_door" type="CanvasLayer" unique_id=1365875388]
+layer = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=483351075]
+material = SubResource("ShaderMaterial_g4v7s")
+offset_right = 1153.0
+offset_bottom = 646.0
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=420699770]
+offset_left = 375.0
+offset_top = 278.0
+offset_right = 767.0
+offset_bottom = 335.0
+color = Color(0, 0, 0, 1)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=151286237]
+offset_left = 233.0
+offset_top = 537.0
+offset_right = 933.0
+offset_bottom = 594.0
+theme_override_fonts/normal_font = ExtResource("2_c5t60")
+theme_override_font_sizes/normal_font_size = 32
+text = "Talvez eu encontre a resposta nos arquivos pela casa"
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="." unique_id=235205015]
+offset_left = 800.0
+offset_top = 15.0
+offset_right = 1128.0
+offset_bottom = 50.0
+theme_override_fonts/normal_font = ExtResource("2_c5t60")
+theme_override_font_sizes/normal_font_size = 32
+text = "pressione [Esc] para sair"
+
+[node name="Button" type="Button" parent="." unique_id=1351067607]
+offset_left = 508.0
+offset_top = 342.0
+offset_right = 635.0
+offset_bottom = 378.0
+theme_override_font_sizes/font_size = 20
+text = "CONFIRMAR
+"
+
+[node name="password" type="LineEdit" parent="." unique_id=1055495876]
+offset_left = 375.0
+offset_top = 279.0
+offset_right = 765.0
+offset_bottom = 333.0
+placeholder_text = "XXXX"
+alignment = 1

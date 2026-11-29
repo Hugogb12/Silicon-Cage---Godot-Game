@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cvui6gbb00r4i"]
+
+[ext_resource type="PackedScene" uid="uid://dp60mtletqtll" path="res://assets/Props/bedroom1/Sofa B.fbx" id="1_itm21"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(5.65, 1.4, 3.035)
+
+[node name="Sofa B" unique_id=1082290069 instance=ExtResource("1_itm21")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1" unique_id=1379093366]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=970712912]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.385, 0.68)
+shape = SubResource("BoxShape3D_g4v7s")

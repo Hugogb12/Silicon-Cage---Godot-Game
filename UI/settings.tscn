@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://ddylt5lf4pc57"]
+
+[ext_resource type="Script" uid="uid://b1xt41clfo170" path="res://scripts/settings.gd" id="1_7iqql"]
+
+[node name="settings" type="CanvasLayer" unique_id=382261446]
+script = ExtResource("1_7iqql")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1504670813]
+offset_right = 1163.0
+offset_bottom = 663.0
+color = Color(0.41, 0.0068333265, 0, 1)
+
+[node name="volume_slider" type="HSlider" parent="." unique_id=2034653589]
+offset_left = 37.0
+offset_top = 148.0
+offset_right = 200.0
+offset_bottom = 164.0
+
+[node name="look_slider" type="HSlider" parent="." unique_id=585751250]
+offset_left = 35.0
+offset_top = 251.0
+offset_right = 198.0
+offset_bottom = 267.0
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=446174168]
+offset_left = 33.0
+offset_top = 25.0
+offset_right = 161.0
+offset_bottom = 55.0
+text = "Window Mode:"
+
+[node name="RichTextLabel4" type="RichTextLabel" parent="." unique_id=667165018]
+offset_left = 34.0
+offset_top = 182.0
+offset_right = 200.0
+offset_bottom = 222.0
+theme_override_font_sizes/normal_font_size = 25
+text = "Gameplay:"
+
+[node name="RichTextLabel6" type="RichTextLabel" parent="." unique_id=131040431]
+offset_left = 32.0
+offset_top = 71.0
+offset_right = 198.0
+offset_bottom = 111.0
+theme_override_font_sizes/normal_font_size = 25
+text = "Audio:"
+
+[node name="RichTextLabel5" type="RichTextLabel" parent="." unique_id=968028397]
+offset_left = 35.0
+offset_top = 219.0
+offset_right = 163.0
+offset_bottom = 249.0
+text = "Look Speed:"
+
+[node name="RichTextLabel3" type="RichTextLabel" parent="." unique_id=651267008]
+offset_left = 31.0
+offset_top = 113.0
+offset_right = 159.0
+offset_bottom = 143.0
+text = "Master Volume:"
+
+[node name="window_mode" type="OptionButton" parent="." unique_id=580577395]
+offset_left = 160.0
+offset_top = 21.0
+offset_right = 283.0
+offset_bottom = 52.0
+selected = 0
+item_count = 2
+popup/item_0/text = "Fullscreen"
+popup/item_0/id = 0
+popup/item_1/text = "Windowed"
+popup/item_1/id = 1
+
+[node name="x_button" type="Button" parent="." unique_id=860455641]
+offset_left = 1109.0
+offset_top = 10.0
+offset_right = 1143.0
+offset_bottom = 49.0
+text = "X"
+
+[connection signal="value_changed" from="volume_slider" to="." method="set_master_volume"]
+[connection signal="value_changed" from="look_slider" to="." method="set_look_speed"]
+[connection signal="item_selected" from="window_mode" to="." method="set_window_mode"]

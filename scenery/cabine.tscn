@@ -1,0 +1,161 @@
+[gd_scene format=3 uid="uid://dss421h1jpn1y"]
+
+[ext_resource type="PackedScene" uid="uid://buyhhegg6xeqs" path="res://assets/Props/Kitchen/psx_prop_base_cabinet_01.fbx" id="1_2aysi"]
+[ext_resource type="Shader" uid="uid://b2hn7ewgtbfvj" path="res://addons/psx_shader/shaders/psx.gdshader" id="2_mbsvs"]
+[ext_resource type="Material" uid="uid://bljwjd24ktvc4" path="res://materials/cabine.tres" id="2_qtr1o"]
+[ext_resource type="Texture2D" uid="uid://hn8pnkvhnodb" path="res://materials/textures/psx_house_cabinet_paint_01.png" id="3_qtr1o"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_wy0w2"]
+render_priority = 0
+shader = ExtResource("2_mbsvs")
+shader_parameter/albedo_tex = ExtResource("3_qtr1o")
+shader_parameter/albedo_color = Color(1, 1, 1, 1)
+shader_parameter/vertex_color_mix = 1.0
+shader_parameter/texture_filter = 0
+shader_parameter/uv_scale = Vector2(0.545, 1.015)
+shader_parameter/uv_offset = Vector2(0, 0)
+shader_parameter/uv_scroll = Vector2(0, 0)
+shader_parameter/affine = 1.0
+shader_parameter/affine_limit = 4.0000000596048
+shader_parameter/pixel_size = 3.0
+shader_parameter/snap_strength = 1.0
+shader_parameter/jitter = 0.0
+shader_parameter/jitter_rate = 12.0
+shader_parameter/lit = 0.8999999798832
+shader_parameter/glow = 0.0
+shader_parameter/emission_strength = 1.0
+shader_parameter/matcap_amount = 0.0
+shader_parameter/billboard = 0
+shader_parameter/fog_amount = 0.0
+shader_parameter/fog_color = Color(0.05, 0.06, 0.08, 1)
+shader_parameter/fog_start = 8.0
+shader_parameter/fog_end = 30.0
+shader_parameter/color_bits = 5
+shader_parameter/dither_amount = 1.0
+shader_parameter/cutout = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_l5sew"]
+render_priority = 0
+shader = ExtResource("2_mbsvs")
+shader_parameter/albedo_tex = ExtResource("3_qtr1o")
+shader_parameter/albedo_color = Color(1, 1, 1, 1)
+shader_parameter/vertex_color_mix = 1.0
+shader_parameter/texture_filter = 0
+shader_parameter/uv_scale = Vector2(0.99, 1.03)
+shader_parameter/uv_offset = Vector2(0, 0)
+shader_parameter/uv_scroll = Vector2(0, 0)
+shader_parameter/affine = 1.0
+shader_parameter/affine_limit = 0.35
+shader_parameter/pixel_size = 3.0
+shader_parameter/snap_strength = 1.0
+shader_parameter/jitter = 0.0
+shader_parameter/jitter_rate = 12.0
+shader_parameter/lit = 0.8999999798832
+shader_parameter/glow = 0.0
+shader_parameter/emission_strength = 1.0
+shader_parameter/matcap_amount = 0.0
+shader_parameter/billboard = 0
+shader_parameter/fog_amount = 0.0
+shader_parameter/fog_color = Color(0.05, 0.06, 0.08, 1)
+shader_parameter/fog_start = 8.0
+shader_parameter/fog_end = 30.0
+shader_parameter/color_bits = 5
+shader_parameter/dither_amount = 1.0
+shader_parameter/cutout = 0.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mbsvs"]
+albedo_color = Color(0.109429784, 0.30963477, 0.3711226, 1)
+albedo_texture = ExtResource("3_qtr1o")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_g7u60"]
+render_priority = 0
+shader = ExtResource("2_mbsvs")
+shader_parameter/albedo_tex = ExtResource("3_qtr1o")
+shader_parameter/albedo_color = Color(1, 1, 1, 1)
+shader_parameter/vertex_color_mix = 1.0
+shader_parameter/texture_filter = 0
+shader_parameter/uv_scale = Vector2(2.02, 1.16)
+shader_parameter/uv_offset = Vector2(0, 0)
+shader_parameter/uv_scroll = Vector2(0, 0)
+shader_parameter/affine = 1.0
+shader_parameter/affine_limit = 0.35
+shader_parameter/pixel_size = 3.0
+shader_parameter/snap_strength = 1.0
+shader_parameter/jitter = 0.0
+shader_parameter/jitter_rate = 12.0
+shader_parameter/lit = 0.8999999798832
+shader_parameter/glow = 0.0
+shader_parameter/emission_strength = 1.0
+shader_parameter/matcap_amount = 0.0
+shader_parameter/billboard = 0
+shader_parameter/fog_amount = 0.0
+shader_parameter/fog_color = Color(0.05, 0.06, 0.08, 1)
+shader_parameter/fog_start = 8.0
+shader_parameter/fog_end = 30.0
+shader_parameter/color_bits = 5
+shader_parameter/dither_amount = 1.0
+shader_parameter/cutout = 0.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wy0w2"]
+albedo_color = Color(0.26657522, 0.2665752, 0.2665752, 1)
+albedo_texture = ExtResource("3_qtr1o")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l5sew"]
+albedo_color = Color(0.3515629, 0.3515629, 0.35156286, 1)
+albedo_texture = ExtResource("3_qtr1o")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(1.085, 1.035, 0.815)
+
+[node name="psx_prop_base_cabinet_01" unique_id=730146859 instance=ExtResource("1_2aysi")]
+
+[node name="Side_-0_44" parent="psx_prop_base_cabinet_01" parent_id_path=PackedInt32Array(1405233907) index="0" unique_id=2040107098]
+material_override = SubResource("ShaderMaterial_wy0w2")
+
+[node name="Side_0_44" parent="psx_prop_base_cabinet_01" parent_id_path=PackedInt32Array(1405233907) index="1" unique_id=210129805]
+material_override = SubResource("ShaderMaterial_wy0w2")
+
+[node name="Back_001" parent="psx_prop_base_cabinet_01" parent_id_path=PackedInt32Array(1405233907) index="2" unique_id=904958258]
+material_override = SubResource("ShaderMaterial_wy0w2")
+
+[node name="Bottom_001" parent="psx_prop_base_cabinet_01" parent_id_path=PackedInt32Array(1405233907) index="3" unique_id=1125736605]
+material_override = SubResource("ShaderMaterial_wy0w2")
+
+[node name="Counter" parent="psx_prop_base_cabinet_01" parent_id_path=PackedInt32Array(1405233907) index="4" unique_id=699005808]
+material_override = SubResource("ShaderMaterial_wy0w2")
+
+[node name="DrawerFront" parent="psx_prop_base_cabinet_01/Cutlery_drawer" parent_id_path=PackedInt32Array(701198599) index="0" unique_id=1303053912]
+material_override = SubResource("ShaderMaterial_l5sew")
+
+[node name="DrawerPull" parent="psx_prop_base_cabinet_01/Cutlery_drawer" parent_id_path=PackedInt32Array(701198599) index="1" unique_id=1432622292]
+material_override = SubResource("StandardMaterial3D_mbsvs")
+
+[node name="DrawerBase" parent="psx_prop_base_cabinet_01/Cutlery_drawer" parent_id_path=PackedInt32Array(701198599) index="2" unique_id=1524710128]
+material_override = SubResource("ShaderMaterial_g7u60")
+
+[node name="DrawerSide_-0_392" parent="psx_prop_base_cabinet_01/Cutlery_drawer" parent_id_path=PackedInt32Array(701198599) index="3" unique_id=622493138]
+material_override = SubResource("ShaderMaterial_g7u60")
+
+[node name="DrawerSide_0_392" parent="psx_prop_base_cabinet_01/Cutlery_drawer" parent_id_path=PackedInt32Array(701198599) index="4" unique_id=1405109788]
+material_override = SubResource("ShaderMaterial_g7u60")
+
+[node name="DrawerBack" parent="psx_prop_base_cabinet_01/Cutlery_drawer" parent_id_path=PackedInt32Array(701198599) index="5" unique_id=2116822753]
+material_override = SubResource("ShaderMaterial_g7u60")
+
+[node name="Door_-1" parent="psx_prop_base_cabinet_01/CabinetDoor_-1_hinge" parent_id_path=PackedInt32Array(408014286) index="0" unique_id=1008011875]
+material_override = ExtResource("2_qtr1o")
+
+[node name="Pull_-1" parent="psx_prop_base_cabinet_01/CabinetDoor_-1_hinge" parent_id_path=PackedInt32Array(408014286) index="1" unique_id=196611037]
+material_override = SubResource("StandardMaterial3D_wy0w2")
+
+[node name="Door_1" parent="psx_prop_base_cabinet_01/CabinetDoor_1_hinge" parent_id_path=PackedInt32Array(1550953196) index="0" unique_id=1187657700]
+material_override = ExtResource("2_qtr1o")
+
+[node name="Pull_1" parent="psx_prop_base_cabinet_01/CabinetDoor_1_hinge" parent_id_path=PackedInt32Array(1550953196) index="1" unique_id=1132668901]
+material_override = SubResource("StandardMaterial3D_l5sew")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1" unique_id=1263803268]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=1989330698]
+transform = Transform3D(0.84, 0, 0, 0, 0.84, 0, 0, 0, 0.84, 0.005, 0.485, -0.03)
+shape = SubResource("BoxShape3D_g4v7s")

@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://b3lyn24dabno3"]
+
+[ext_resource type="PackedScene" uid="uid://coscw52hw0iyx" path="res://assets/Props/bthroom/Toilet.fbx" id="1_u1i7d"]
+[ext_resource type="Shader" uid="uid://b2hn7ewgtbfvj" path="res://addons/psx_shader/shaders/psx.gdshader" id="2_g8ju7"]
+[ext_resource type="Texture2D" uid="uid://dsxqwpjq00glw" path="res://materials/textures/psx_house_day_sky_01.png" id="3_g8ju7"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_fh8wy"]
+render_priority = 0
+shader = ExtResource("2_g8ju7")
+shader_parameter/albedo_tex = ExtResource("3_g8ju7")
+shader_parameter/albedo_color = Color(1, 1, 1, 1)
+shader_parameter/vertex_color_mix = 1.0
+shader_parameter/texture_filter = 0
+shader_parameter/uv_scale = Vector2(0.66, 0.75)
+shader_parameter/uv_offset = Vector2(0, 0)
+shader_parameter/uv_scroll = Vector2(0, 0)
+shader_parameter/affine = 1.0
+shader_parameter/affine_limit = 0.35
+shader_parameter/pixel_size = 3.0
+shader_parameter/snap_strength = 1.0
+shader_parameter/jitter = 0.0
+shader_parameter/jitter_rate = 12.0
+shader_parameter/lit = 0.8999999798832
+shader_parameter/glow = 0.0
+shader_parameter/emission_strength = 1.0
+shader_parameter/matcap_amount = 0.0
+shader_parameter/billboard = 0
+shader_parameter/fog_amount = 0.0
+shader_parameter/fog_color = Color(0.05, 0.06, 0.08, 1)
+shader_parameter/fog_start = 8.0
+shader_parameter/fog_end = 30.0
+shader_parameter/color_bits = 5
+shader_parameter/dither_amount = 1.0
+shader_parameter/cutout = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_xkp4e"]
+render_priority = 0
+shader = ExtResource("2_g8ju7")
+shader_parameter/albedo_color = Color(0, 0.38039216, 0.44705883, 1)
+shader_parameter/vertex_color_mix = 1.0
+shader_parameter/texture_filter = 0
+shader_parameter/uv_scale = Vector2(7.225, 13.88)
+shader_parameter/uv_offset = Vector2(0, 0)
+shader_parameter/uv_scroll = Vector2(0, 0)
+shader_parameter/affine = 1.0
+shader_parameter/affine_limit = 0.35
+shader_parameter/pixel_size = 3.0
+shader_parameter/snap_strength = 1.0
+shader_parameter/jitter = 0.0
+shader_parameter/jitter_rate = 12.0
+shader_parameter/lit = 0.8999999798832
+shader_parameter/glow = 0.0
+shader_parameter/emission_strength = 1.0
+shader_parameter/matcap_amount = 0.0
+shader_parameter/billboard = 0
+shader_parameter/fog_amount = 0.0
+shader_parameter/fog_color = Color(0.05, 0.06, 0.08, 1)
+shader_parameter/fog_start = 8.0
+shader_parameter/fog_end = 30.0
+shader_parameter/color_bits = 5
+shader_parameter/dither_amount = 1.0
+shader_parameter/cutout = 0.0
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(0.365, 0.605, 0.675)
+
+[node name="Toilet" unique_id=1778011794 instance=ExtResource("1_u1i7d")]
+
+[node name="BackPipe" parent="Toilet" parent_id_path=PackedInt32Array(1141292191) index="0" unique_id=922747832]
+material_override = SubResource("ShaderMaterial_fh8wy")
+
+[node name="FlushHandle" parent="Toilet" parent_id_path=PackedInt32Array(1141292191) index="1" unique_id=317684431]
+material_override = SubResource("ShaderMaterial_fh8wy")
+
+[node name="TankCover" parent="Toilet" parent_id_path=PackedInt32Array(1141292191) index="2" unique_id=1869884952]
+material_override = SubResource("ShaderMaterial_fh8wy")
+
+[node name="ToiletBase" parent="Toilet" parent_id_path=PackedInt32Array(1141292191) index="3" unique_id=1454825756]
+material_override = SubResource("ShaderMaterial_fh8wy")
+
+[node name="ToiletSeat" parent="Toilet" parent_id_path=PackedInt32Array(1141292191) index="4" unique_id=1733549761]
+material_override = SubResource("ShaderMaterial_fh8wy")
+
+[node name="ToiletSeatCover" parent="Toilet" parent_id_path=PackedInt32Array(1141292191) index="5" unique_id=1587091899]
+material_override = SubResource("ShaderMaterial_fh8wy")
+
+[node name="Water" parent="Toilet" parent_id_path=PackedInt32Array(1141292191) index="6" unique_id=442464002]
+material_override = SubResource("ShaderMaterial_xkp4e")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1" unique_id=336061140]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=2089349490]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.005, 0.515, -0.06)
+shape = SubResource("BoxShape3D_g4v7s")

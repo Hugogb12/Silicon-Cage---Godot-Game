@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://u8ss5qln7m4k"]
+
+[ext_resource type="PackedScene" uid="uid://y30e34rgew70" path="res://robot_anim/main_model.fbx" id="1_wo7m6"]
+[ext_resource type="Shader" uid="uid://cr70jmt08s0l6" path="res://materials/psx.gdshader" id="2_qida0"]
+[ext_resource type="Texture2D" uid="uid://bjm1su3f65hir" path="res://assets/Modules/Textures/n4_DefaultMaterial_BaseColor.png" id="3_bum5s"]
+[ext_resource type="AnimationLibrary" uid="uid://cml320yrke562" path="res://robot_anim/Idle.fbx" id="4_aftr5"]
+[ext_resource type="AnimationLibrary" uid="uid://xkxbukgumek1" path="res://robot_anim/run.fbx" id="5_5w6ow"]
+[ext_resource type="AnimationLibrary" uid="uid://bc4h8n6jtii58" path="res://robot_anim/walk.fbx" id="6_exmmb"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vobvx"]
+render_priority = 0
+shader = ExtResource("2_qida0")
+shader_parameter/albedo_tex = ExtResource("3_bum5s")
+shader_parameter/albedo_color = Color(0.74504983, 0.06544844, 0.09942866, 1)
+shader_parameter/vertex_color_mix = 1.0
+shader_parameter/texture_filter = 0
+shader_parameter/uv_scale = Vector2(1, 1)
+shader_parameter/uv_offset = Vector2(0, 0)
+shader_parameter/uv_scroll = Vector2(0, 0)
+shader_parameter/affine = 1.0
+shader_parameter/affine_limit = 0.35
+shader_parameter/pixel_size = 3.0
+shader_parameter/snap_strength = 1.0
+shader_parameter/jitter = 0.0
+shader_parameter/jitter_rate = 12.0
+shader_parameter/lit = 1.0
+shader_parameter/glow = 0.0
+shader_parameter/emission_strength = 1.0
+shader_parameter/matcap_amount = 0.0
+shader_parameter/billboard = 0
+shader_parameter/fog_amount = 0.0
+shader_parameter/fog_color = Color(0.05, 0.06, 0.08, 1)
+shader_parameter/fog_start = 8.0
+shader_parameter/fog_end = 30.0
+shader_parameter/color_bits = 5
+shader_parameter/dither_amount = 1.0
+shader_parameter/cutout = 0.0
+
+[node name="main_model" unique_id=789279410 instance=ExtResource("1_wo7m6")]
+
+[node name="GeneralSkeleton" parent="Armature" parent_id_path=PackedInt32Array(802613972) index="0" unique_id=1646653262]
+bones/0/position = Vector3(-0.0008908221, 0.98614955, 0.017302696)
+bones/0/rotation = Quaternion(0.033326082, -0.032175414, -0.0024734053, 0.9989235)
+bones/1/rotation = Quaternion(-0.08089651, 0.07575395, 0.991931, 0.061564084)
+bones/2/rotation = Quaternion(0.02440911, 0.99861044, -0.044666722, 0.013651135)
+bones/3/rotation = Quaternion(0.057708967, 0.7061235, -0.7028396, -0.06384271)
+bones/7/rotation = Quaternion(0.0014818532, 0.0027343289, -7.4933785e-05, 0.9999952)
+bones/8/rotation = Quaternion(0.0044561177, 0.0048545515, -0.0012872848, 0.99997747)
+bones/9/rotation = Quaternion(0.4627217, -0.49392354, -0.61986625, -0.397107)
+bones/12/scale = Vector3(-0.055, -0.055, -0.055)
+bones/13/rotation = Quaternion(0.16407932, 0.0025576053, 0.028435256, 0.9860339)
+bones/14/rotation = Quaternion(0.25118044, 1.4901159e-08, 0.020461736, 0.967724)
+bones/15/rotation = Quaternion(0.13578327, 2.9802319e-08, 0.011061161, 0.9906768)
+bones/17/rotation = Quaternion(-0.18778738, -0.6198685, -0.0932965, 0.75617105)
+bones/18/rotation = Quaternion(0.17010677, -0.14983137, -0.008788408, 0.97392863)
+bones/19/rotation = Quaternion(0.03013241, -0.13945307, 0.1382942, 0.98006105)
+bones/21/rotation = Quaternion(0.1845143, 0.007982283, 0.009296625, 0.9827535)
+bones/22/rotation = Quaternion(0.314464, 1.3411042e-07, 0.025616968, 0.94892365)
+bones/23/rotation = Quaternion(0.24440137, 8.9406946e-08, 0.019909466, 0.9694697)
+bones/25/rotation = Quaternion(-0.10971152, -0.0100335935, 0.024256114, 0.9936169)
+bones/26/rotation = Quaternion(0.08819651, 0.02948674, -0.020005103, 0.9954656)
+bones/28/rotation = Quaternion(0.47790354, 0.49134758, 0.59773344, -0.41581327)
+bones/31/scale = Vector3(0.08, 0.08, 0.08)
+bones/32/rotation = Quaternion(-0.20471542, 0.0041062534, 0.039175242, -0.9780287)
+bones/33/rotation = Quaternion(0.2740218, -4.4703484e-07, -0.028081149, 0.9613134)
+bones/34/rotation = Quaternion(0.16999333, -2.8312203e-07, -0.017420588, 0.9852912)
+bones/36/rotation = Quaternion(-0.35921264, 0.6860165, 0.13372943, 0.6184369)
+bones/37/rotation = Quaternion(0.22757183, 0.14699274, 0.06793833, 0.9602024)
+bones/38/rotation = Quaternion(-0.009540253, 0.04286399, -0.011727305, 0.9989666)
+bones/40/rotation = Quaternion(0.2177122, 0.004357919, -0.07900578, 0.9728004)
+bones/41/rotation = Quaternion(0.35652328, -5.5134296e-07, -0.03653589, 0.9335718)
+bones/42/rotation = Quaternion(0.20130774, -3.2782555e-07, -0.020629615, 0.9793108)
+bones/44/rotation = Quaternion(0.11478495, 0.0708264, 0.9881627, -0.07309343)
+bones/45/rotation = Quaternion(-0.021595065, 0.99671394, -0.0662754, 0.041263614)
+bones/46/rotation = Quaternion(-0.056147646, 0.6952022, -0.7138863, 0.062511615)
+
+[node name="textured" parent="Armature/GeneralSkeleton" index="0" unique_id=1676825335]
+material_override = SubResource("ShaderMaterial_vobvx")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." index="1" unique_id=128501835]
+libraries/Idle = ExtResource("4_aftr5")
+libraries/run = ExtResource("5_5w6ow")
+libraries/walk = ExtResource("6_exmmb")

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c257x2psq5liy"
+path="res://.godot/imported/Dark Atmosphere to Synth.wav-4e456714305f6ae4c6118d1fe5b40a1d.sample"
+
+[deps]
+
+source_file="res://audio/Dark Atmosphere to Synth.wav"
+dest_files=["res://.godot/imported/Dark Atmosphere to Synth.wav-4e456714305f6ae4c6118d1fe5b40a1d.sample"]
+
+[params]
+
+force/8_bit=true
+force/mono=true
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=2
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

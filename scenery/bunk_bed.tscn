@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://ibv6xp1716ny"]
+
+[ext_resource type="PackedScene" uid="uid://pyhnytb2we4u" path="res://assets/Props/bedroom1/Bunk Bed.fbx" id="1_wimn2"]
+
+[node name="Bunk Bed" unique_id=719536161 instance=ExtResource("1_wimn2")]
+transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, 0, 0, 0)

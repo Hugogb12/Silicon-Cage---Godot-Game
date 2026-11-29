@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://bs0fhopp6osdw"]
+
+[ext_resource type="Shader" uid="uid://ter0wcwh4v1o" path="res://new_shader.gdshader" id="1_ltd3m"]
+[ext_resource type="FontFile" uid="uid://jdsqovx0pcwh" path="res://UI/VT323-Regular.ttf" id="2_jfm1e"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_yf5fn"]
+shader = ExtResource("1_ltd3m")
+shader_parameter/alpha = 0.82000003895
+shader_parameter/inner_radius = 0.0
+shader_parameter/outer_radius = 1.0
+
+[node name="pause_menu" type="CanvasLayer" unique_id=1814774542]
+layer = 2
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=432458985]
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(28.720003, 16.400003)
+mouse_filter = 2
+color = Color(0.49803922, 0, 0.03137255, 0.3137255)
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2013139536]
+material = SubResource("ShaderMaterial_yf5fn")
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(28.84, 16.239998)
+mouse_filter = 2
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=121730153]
+offset_left = 866.0
+offset_top = 218.0
+offset_right = 1086.0
+offset_bottom = 284.0
+theme_override_fonts/normal_font = ExtResource("2_jfm1e")
+theme_override_font_sizes/normal_font_size = 70
+bbcode_enabled = true
+text = "[center][shake]PAUSED[/shake][/center]"
+scroll_active = false
+
+[node name="resume" type="Button" parent="." unique_id=516096434]
+offset_left = 917.0
+offset_top = 306.0
+offset_right = 1044.0
+offset_bottom = 356.0
+mouse_default_cursor_shape = 2
+theme_override_fonts/font = ExtResource("2_jfm1e")
+theme_override_font_sizes/font_size = 50
+text = "RESUME"
+flat = true
+
+[node name="settings" type="Button" parent="." unique_id=492896246]
+offset_left = 895.0
+offset_top = 373.0
+offset_right = 1063.0
+offset_bottom = 431.0
+mouse_default_cursor_shape = 2
+theme_override_fonts/font = ExtResource("2_jfm1e")
+theme_override_font_sizes/font_size = 50
+text = "SETTINGS"
+flat = true
+
+[node name="credits" type="Button" parent="." unique_id=165588085]
+offset_left = 892.0
+offset_top = 436.0
+offset_right = 1060.0
+offset_bottom = 494.0
+mouse_default_cursor_shape = 2
+theme_override_fonts/font = ExtResource("2_jfm1e")
+theme_override_font_sizes/font_size = 50
+text = "CREDITS"
+flat = true
+
+[node name="quit" type="Button" parent="." unique_id=1135834634]
+offset_left = 921.0
+offset_top = 544.0
+offset_right = 1048.0
+offset_bottom = 602.0
+mouse_default_cursor_shape = 2
+theme_override_fonts/font = ExtResource("2_jfm1e")
+theme_override_font_sizes/font_size = 50
+text = "LEAVE"
+flat = true

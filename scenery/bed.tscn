@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://dktvckhmevuyc"]
+
+[ext_resource type="PackedScene" uid="uid://cxe3826jqiqcu" path="res://assets/Props/bedroom1/home_double_bed_01.fbx" id="1_7tk1s"]
+[ext_resource type="Shader" uid="uid://b2hn7ewgtbfvj" path="res://addons/psx_shader/shaders/psx.gdshader" id="2_wtaaf"]
+[ext_resource type="Texture2D" uid="uid://dplgedfbxtcgr" path="res://materials/textures/home_bedside_cabinet_01_basecolor.png" id="3_xdhlm"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_l10nb"]
+render_priority = 0
+shader = ExtResource("2_wtaaf")
+shader_parameter/albedo_tex = ExtResource("3_xdhlm")
+shader_parameter/albedo_color = Color(0.68307734, 0.6830774, 0.68307734, 1)
+shader_parameter/vertex_color_mix = 1.0
+shader_parameter/texture_filter = 1
+shader_parameter/uv_scale = Vector2(-0.145, 1.09)
+shader_parameter/uv_offset = Vector2(0.005, 0)
+shader_parameter/uv_scroll = Vector2(0, 0)
+shader_parameter/affine = 1.0
+shader_parameter/affine_limit = 4.0000000596048
+shader_parameter/pixel_size = 3.0
+shader_parameter/snap_strength = 1.0
+shader_parameter/jitter = 0.0
+shader_parameter/jitter_rate = 12.0
+shader_parameter/lit = 0.8999999798832
+shader_parameter/glow = 0.0
+shader_parameter/emission_strength = 1.0
+shader_parameter/matcap_amount = 0.0
+shader_parameter/billboard = 0
+shader_parameter/fog_amount = 0.0
+shader_parameter/fog_color = Color(0.05, 0.06, 0.08, 1)
+shader_parameter/fog_start = 8.0
+shader_parameter/fog_end = 30.0
+shader_parameter/color_bits = 5
+shader_parameter/dither_amount = 1.0
+shader_parameter/cutout = 0.0
+
+[node name="home_double_bed_01" unique_id=506986098 instance=ExtResource("1_7tk1s")]
+
+[node name="home_double_bed_01" parent="." index="0" unique_id=722322051]
+material_override = SubResource("ShaderMaterial_l10nb")

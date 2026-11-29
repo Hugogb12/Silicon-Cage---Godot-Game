@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://je08p7vga3w4"]
+
+[ext_resource type="PackedScene" uid="uid://cdqwlqo00a5yi" path="res://assets/Props/bthroom/Sink.fbx" id="1_fjffu"]
+[ext_resource type="Shader" uid="uid://b2hn7ewgtbfvj" path="res://addons/psx_shader/shaders/psx.gdshader" id="2_qbtig"]
+[ext_resource type="Texture2D" uid="uid://peyqywvu0kxv" path="res://materials/textures/psx_house_stove_enamel_01.png" id="3_v7sle"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_k1kd6"]
+render_priority = 0
+shader = ExtResource("2_qbtig")
+shader_parameter/albedo_tex = ExtResource("3_v7sle")
+shader_parameter/albedo_color = Color(1, 1, 1, 1)
+shader_parameter/vertex_color_mix = 1.0
+shader_parameter/texture_filter = 0
+shader_parameter/uv_scale = Vector2(0.74, 0.825)
+shader_parameter/uv_offset = Vector2(0, 0)
+shader_parameter/uv_scroll = Vector2(0, 0)
+shader_parameter/affine = 1.0
+shader_parameter/affine_limit = 0.35
+shader_parameter/pixel_size = 3.0
+shader_parameter/snap_strength = 1.0
+shader_parameter/jitter = 0.0
+shader_parameter/jitter_rate = 12.0
+shader_parameter/lit = 0.8999999798832
+shader_parameter/glow = 0.0
+shader_parameter/emission_strength = 1.0
+shader_parameter/matcap_amount = 0.0
+shader_parameter/billboard = 0
+shader_parameter/fog_amount = 0.0
+shader_parameter/fog_color = Color(0.05, 0.06, 0.08, 1)
+shader_parameter/fog_start = 8.0
+shader_parameter/fog_end = 30.0
+shader_parameter/color_bits = 5
+shader_parameter/dither_amount = 1.0
+shader_parameter/cutout = 0.0
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(2.27, 2.3, 1.13)
+
+[node name="Sink" unique_id=1693180424 instance=ExtResource("1_fjffu")]
+
+[node name="Sink" parent="." index="0" unique_id=123956681]
+material_override = SubResource("ShaderMaterial_k1kd6")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1" unique_id=1229869881]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=587536343]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.08, -0.97, 0.545)
+shape = SubResource("BoxShape3D_g4v7s")

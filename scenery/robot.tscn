@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://dmajefngbbecp"]
+
+[ext_resource type="PackedScene" uid="uid://b3l1qfd4jjw3f" path="res://assets/Modules/main_model.fbx" id="1_x062b"]
+[ext_resource type="Shader" uid="uid://b2hn7ewgtbfvj" path="res://addons/psx_shader/shaders/psx.gdshader" id="2_ss6en"]
+[ext_resource type="Texture2D" uid="uid://bjm1su3f65hir" path="res://assets/Modules/Textures/n4_DefaultMaterial_BaseColor.png" id="2_yj463"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_6nm6o"]
+render_priority = 0
+shader = ExtResource("2_ss6en")
+shader_parameter/albedo_tex = ExtResource("2_yj463")
+shader_parameter/albedo_color = Color(0.17265806, 3.7226127e-07, 0.009119947, 1)
+shader_parameter/vertex_color_mix = 1.0
+shader_parameter/texture_filter = 0
+shader_parameter/uv_scale = Vector2(0.99, 0.99)
+shader_parameter/uv_offset = Vector2(0, 0)
+shader_parameter/uv_scroll = Vector2(0, 0)
+shader_parameter/affine = 1.0
+shader_parameter/affine_limit = 8.0
+shader_parameter/pixel_size = 3.0
+shader_parameter/snap_strength = 1.0
+shader_parameter/jitter = 0.0
+shader_parameter/jitter_rate = 12.0
+shader_parameter/lit = 0.999999977648
+shader_parameter/glow = 0.0
+shader_parameter/emission_strength = 1.0
+shader_parameter/matcap_amount = 0.0
+shader_parameter/billboard = 0
+shader_parameter/fog_amount = 0.0
+shader_parameter/fog_color = Color(0.05, 0.06, 0.08, 1)
+shader_parameter/fog_start = 8.0
+shader_parameter/fog_end = 30.0
+shader_parameter/color_bits = 5
+shader_parameter/dither_amount = 1.0
+shader_parameter/cutout = 0.0
+
+[node name="main_model" unique_id=1833545638 instance=ExtResource("1_x062b")]
+
+[node name="textured" parent="Armature/Skeleton3D" parent_id_path=PackedInt32Array(1283856590) index="0" unique_id=2111582042]
+material_override = SubResource("ShaderMaterial_6nm6o")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Armature/Skeleton3D" parent_id_path=PackedInt32Array(1283856590) index="1" unique_id=1703805677]
+transform = Transform3D(1, 0, 0, 0, 1, 1.9428903e-14, 0, -1.9428903e-14, 1, -0.000356673, 0.0065846117, 0.0049879197)
+light_color = Color(0.89024794, 0, 0.0709533, 1)
+omni_range = 0.05005545
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="Armature/Skeleton3D" parent_id_path=PackedInt32Array(1283856590) index="2" unique_id=46013698]
+transform = Transform3D(1, 0, 0, 0, 1, 1.9428903e-14, 0, -1.9428903e-14, 1, 0.00044818132, 0.0065846117, 0.0049879197)
+light_color = Color(0.89024794, 0, 0.0709533, 1)
+omni_range = 0.05005545

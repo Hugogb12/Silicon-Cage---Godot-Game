@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://brg7r1wmu701j"]
+
+[ext_resource type="Texture2D" uid="uid://bjut0m5kvlq7t" path="res://materials/textures/psx_house_clock_01.png" id="1_8xg1o"]
+
+[resource]
+albedo_texture = ExtResource("1_8xg1o")

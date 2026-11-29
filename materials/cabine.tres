@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bljwjd24ktvc4"]
+
+[ext_resource type="Texture2D" uid="uid://hn8pnkvhnodb" path="res://materials/textures/psx_house_cabinet_paint_01.png" id="1_5gt3o"]
+
+[resource]
+albedo_texture = ExtResource("1_5gt3o")

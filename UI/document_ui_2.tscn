@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://bhgrhtup7gc45"]
+
+[ext_resource type="FontFile" uid="uid://jdsqovx0pcwh" path="res://UI/VT323-Regular.ttf" id="1_1g5km"]
+
+[node name="document_ui2" type="CanvasLayer" unique_id=2124540871]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=637455495]
+offset_left = 276.00003
+offset_right = 316.00003
+offset_bottom = 40.0
+scale = Vector2(14.199999, 16.279999)
+color = Color(0, 0.18583624, 0.6790552, 0.37254903)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=563104523]
+offset_left = 287.0
+offset_top = 15.0
+offset_right = 831.0
+offset_bottom = 626.0
+theme_override_fonts/normal_font = ExtResource("1_1g5km")
+theme_override_font_sizes/normal_font_size = 27
+bbcode_enabled = true
+text = "[center][color=yellow]DISPOSITIVO DE DADOS[/color][/center]
+[color=yellow]
+[center]Estado do arquivo:[color=red] 65.90% - corrompido[/color]
+Data da ultima edição: 20/05/2097[/center]
+
+
+FIlh$, m& descul#e, eu juro que V9u c0ns+gu1r_____
+t1irar v0ce desse lugar, n=ao s\" 01pre0cu[ep, o0 papai vai te b9scar, n!o TEN(AMEDO!@#mm**&!@#*!@*************************************************
+010101...........
+de1wei o codigo de saida esSc0nd1do em um dispositivo de d4d0s c4so alg0 4conteeça comig...
+>"
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="." unique_id=304007665]
+offset_left = 811.0
+offset_top = 18.0
+offset_right = 1139.0
+offset_bottom = 53.0
+theme_override_fonts/normal_font = ExtResource("1_1g5km")
+theme_override_font_sizes/normal_font_size = 32
+text = "pressione [Esc] para sair"

@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://bxgikcy2rfpnv"]
+
+[ext_resource type="PackedScene" uid="uid://76l54di354oj" path="res://assets/Props/Kitchen/psx_prop_radiator_01.fbx" id="1_uqji3"]
+[ext_resource type="Texture2D" uid="uid://swwagfqf0e0c" path="res://materials/textures/psx_house_wallpaper_02_01.png" id="2_arqe2"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_arqe2"]
+albedo_texture = ExtResource("2_arqe2")
+metallic = 1.0
+uv1_scale = Vector3(15.895, 15.895, 15.895)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yf5fn"]
+size = Vector3(1.19, 0.61, 0.155)
+
+[node name="psx_prop_radiator_01" unique_id=1745216227 instance=ExtResource("1_uqji3")]
+
+[node name="Section_0" parent="psx_prop_radiator_01" parent_id_path=PackedInt32Array(743456414) index="0" unique_id=971426029]
+material_override = SubResource("StandardMaterial3D_arqe2")
+
+[node name="Section_1" parent="psx_prop_radiator_01" parent_id_path=PackedInt32Array(743456414) index="1" unique_id=1912699868]
+material_override = SubResource("StandardMaterial3D_arqe2")
+
+[node name="Section_2" parent="psx_prop_radiator_01" parent_id_path=PackedInt32Array(743456414) index="2" unique_id=1167502907]
+material_override = SubResource("StandardMaterial3D_arqe2")
+
+[node name="Section_3" parent="psx_prop_radiator_01" parent_id_path=PackedInt32Array(743456414) index="3" unique_id=1757816497]
+material_override = SubResource("StandardMaterial3D_arqe2")
+
+[node name="Section_4" parent="psx_prop_radiator_01" parent_id_path=PackedInt32Array(743456414) index="4" unique_id=1108620960]
+material_override = SubResource("StandardMaterial3D_arqe2")
+
+[node name="Section_5" parent="psx_prop_radiator_01" parent_id_path=PackedInt32Array(743456414) index="5" unique_id=1482630810]
+material_override = SubResource("StandardMaterial3D_arqe2")
+
+[node name="Manifold_0_19" parent="psx_prop_radiator_01" parent_id_path=PackedInt32Array(743456414) index="6" unique_id=946738040]
+material_override = SubResource("StandardMaterial3D_arqe2")
+
+[node name="Manifold_0_56" parent="psx_prop_radiator_01" parent_id_path=PackedInt32Array(743456414) index="7" unique_id=357638557]
+material_override = SubResource("StandardMaterial3D_arqe2")
+
+[node name="SupplyPipe" parent="psx_prop_radiator_01" parent_id_path=PackedInt32Array(743456414) index="8" unique_id=1455765413]
+material_override = SubResource("StandardMaterial3D_arqe2")
+
+[node name="Valve" parent="psx_prop_radiator_01" parent_id_path=PackedInt32Array(743456414) index="9" unique_id=145063688]
+material_override = SubResource("StandardMaterial3D_arqe2")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1" unique_id=1582504830]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=356693303]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.035, 0.38, 0.01)
+shape = SubResource("BoxShape3D_yf5fn")

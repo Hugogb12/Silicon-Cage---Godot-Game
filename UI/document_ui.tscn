@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://dvullw2kyvt2s"]
+
+[ext_resource type="FontFile" uid="uid://jdsqovx0pcwh" path="res://UI/VT323-Regular.ttf" id="1_xqowe"]
+
+[node name="document_ui" type="CanvasLayer" unique_id=1040432032]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1630455168]
+offset_left = 276.00003
+offset_right = 316.00003
+offset_bottom = 40.0
+scale = Vector2(14.199999, 16.279999)
+color = Color(0, 0.18583624, 0.6790552, 0.37254903)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1646981249]
+offset_left = 287.0
+offset_top = 15.0
+offset_right = 831.0
+offset_bottom = 626.0
+theme_override_fonts/normal_font = ExtResource("1_xqowe")
+theme_override_font_sizes/normal_font_size = 27
+bbcode_enabled = true
+text = "[center][color=yellow]DISPOSITIVO DE DADOS[/color][/center]
+[color=yellow]
+[center]Estado do arquivo:[color=green] 85.54% - pouca corrupção[/color]
+Data da ultima edição: 15/11/2097[/center]
+
+Mundo da p?otector X, conheça as n&vwstecnologias!
+Muitos de voccces n4o devem conhecer o mais novo 
+Xspace, u0m 1oca~ onde sua vida nao tempra#zo eseu
+Cem anos serão os novos 30!
+Venha para protector X e garanta ja su%alvação, é
+Impossivel perder essa chance!
+Inicie sua nova vida com a protector X!!!!!
+>"
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="." unique_id=1983467034]
+offset_left = 811.0
+offset_top = 18.0
+offset_right = 1139.0
+offset_bottom = 53.0
+theme_override_fonts/normal_font = ExtResource("1_xqowe")
+theme_override_font_sizes/normal_font_size = 32
+text = "pressione [Esc] para sair"

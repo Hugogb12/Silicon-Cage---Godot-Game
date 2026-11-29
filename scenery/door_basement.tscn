@@ -1,0 +1,133 @@
+[gd_scene format=3 uid="uid://cq4sinrrqougt"]
+
+[ext_resource type="Shader" uid="uid://b2hn7ewgtbfvj" path="res://addons/psx_shader/shaders/psx.gdshader" id="1_2rgw1"]
+[ext_resource type="Texture2D" uid="uid://cmtani4olj51t" path="res://addons/psx_shader/assets/runes.png" id="2_8nklf"]
+[ext_resource type="Texture2D" uid="uid://sduxbyi8eeul" path="res://addons/psx_shader/assets/lava.png" id="3_8nklf"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(1, 0.04, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_uew2s"]
+render_priority = 0
+shader = ExtResource("1_2rgw1")
+shader_parameter/albedo_tex = ExtResource("2_8nklf")
+shader_parameter/albedo_color = Color(18.892157, 0, 0, 1)
+shader_parameter/vertex_color_mix = 1.0
+shader_parameter/texture_filter = 0
+shader_parameter/uv_scale = Vector2(2.14, 0.235)
+shader_parameter/uv_offset = Vector2(0, 0)
+shader_parameter/uv_scroll = Vector2(0, 0.1)
+shader_parameter/affine = 1.0
+shader_parameter/affine_limit = 4.0000000596048
+shader_parameter/pixel_size = 3.0
+shader_parameter/snap_strength = 1.0
+shader_parameter/jitter = 0.0
+shader_parameter/jitter_rate = 12.0
+shader_parameter/lit = 0.8999999798832
+shader_parameter/glow = 0.0
+shader_parameter/emission_strength = 1.0
+shader_parameter/matcap_amount = 0.0
+shader_parameter/billboard = 0
+shader_parameter/fog_amount = 0.0
+shader_parameter/fog_color = Color(0.05, 0.06, 0.08, 1)
+shader_parameter/fog_start = 8.0
+shader_parameter/fog_end = 30.0
+shader_parameter/color_bits = 5
+shader_parameter/dither_amount = 1.0
+shader_parameter/cutout = 0.0
+
+[sub_resource type="BoxMesh" id="BoxMesh_g4v7s"]
+material = SubResource("ShaderMaterial_uew2s")
+size = Vector3(1, 0.08496094, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_56blc"]
+render_priority = 0
+shader = ExtResource("1_2rgw1")
+shader_parameter/albedo_tex = ExtResource("3_8nklf")
+shader_parameter/albedo_color = Color(0, 8.136166, 8.136163, 1)
+shader_parameter/vertex_color_mix = 1.0
+shader_parameter/texture_filter = 0
+shader_parameter/uv_scale = Vector2(0.665, -0.155)
+shader_parameter/uv_offset = Vector2(0, 0)
+shader_parameter/uv_scroll = Vector2(0, 0)
+shader_parameter/affine = 1.0
+shader_parameter/affine_limit = 4.0000000596048
+shader_parameter/pixel_size = 3.0
+shader_parameter/snap_strength = 1.0
+shader_parameter/jitter = 0.0
+shader_parameter/jitter_rate = 12.0
+shader_parameter/lit = 0.8999999798832
+shader_parameter/glow = 0.0
+shader_parameter/emission_strength = 1.0
+shader_parameter/matcap_amount = 0.0
+shader_parameter/billboard = 0
+shader_parameter/fog_amount = 0.0
+shader_parameter/fog_color = Color(0.05, 0.06, 0.08, 1)
+shader_parameter/fog_start = 8.0
+shader_parameter/fog_end = 30.0
+shader_parameter/color_bits = 5
+shader_parameter/dither_amount = 1.0
+shader_parameter/cutout = 0.0
+
+[sub_resource type="BoxMesh" id="BoxMesh_yf5fn"]
+material = SubResource("ShaderMaterial_56blc")
+
+[sub_resource type="Animation" id="Animation_8nklf"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_uew2s"]
+resource_name = "open"
+length = 0.76666665
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.76666665),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(-1.5707964, 0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_56blc"]
+_data = {
+&"RESET": SubResource("Animation_8nklf"),
+&"open": SubResource("Animation_uew2s")
+}
+
+[node name="bsmt_door" type="Node3D" unique_id=1675910007]
+
+[node name="hinge" type="Node3D" parent="." unique_id=1160530924]
+transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 0, -0.4892845)
+
+[node name="bsmt_door" type="StaticBody3D" parent="hinge" unique_id=143772928]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.4892845)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="hinge/bsmt_door" unique_id=201114868]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, 0)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="hinge" unique_id=555409981]
+transform = Transform3D(1, 0, 0, 0, 0.72455037, 0, 0, 0, 1, 0, 0.040014386, 0.4892845)
+mesh = SubResource("BoxMesh_g4v7s")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="hinge" unique_id=446619929]
+transform = Transform3D(0.5038918, 0, 0, 0, 0.024588197, 0, 0, 0, 0.21529531, 0, 0.07943463, 0.79227006)
+mesh = SubResource("BoxMesh_yf5fn")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="hinge" unique_id=743803860]
+libraries/ = SubResource("AnimationLibrary_56blc")
