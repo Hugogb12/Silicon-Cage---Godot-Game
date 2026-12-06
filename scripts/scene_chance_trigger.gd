@@ -1,6 +1,7 @@
 extends Area3D
 
-@export var scene_name: String = "ending"
+# Escolha a cena pelo Inspetor (ícone de pasta). O caminho completo funciona no jogo exportado.
+@export_file("*.tscn") var scene_name: String = "res://UI/ending.tscn"
 @export var debug := true   # imprime diagnóstico no console (aba Output); desligue quando funcionar
 
 var triggered := false
@@ -14,7 +15,7 @@ func _ready() -> void:
 	if not body_entered.is_connected(enter_trigger):
 		body_entered.connect(enter_trigger)
 	_player = get_tree().current_scene.get_node_or_null("player") as CollisionObject3D
-	_scene_path = _resolve_scene_path()
+	_scene_path = scene_name
 	_check_setup()
 
 
@@ -67,7 +68,9 @@ func _physics_process(delta: float) -> void:
 # ------------------------------------------------------------------ Verificação inicial
 
 func _check_setup() -> void:
-	if not ResourceLoader.exists(_scene_path):
+	if not _scene_path.begins_with("res://"):
+		push_error("[GATILHO] Scene Name precisa ser um caminho completo (res://...). Valor atual: '" + _scene_path + "'. Selecione o arquivo no Inspetor.")
+	elif not ResourceLoader.exists(_scene_path):
 		push_error("[GATILHO] Cena não encontrada: " + _scene_path)
 	elif debug:
 		print("[GATILHO] cena do final: ", _scene_path)
@@ -132,32 +135,3 @@ func _point_in_shape(cs: CollisionShape3D, point: Vector3) -> bool:
 	if sphere:
 		return local.length() <= sphere.radius
 	return cs.shape.get_debug_mesh().get_aabb().has_point(local)
-
-
-# ------------------------------------------------------------------ Caminho da cena
-
-func _resolve_scene_path() -> String:
-	if scene_name.begins_with("res://"):
-		return scene_name
-	var file := scene_name if scene_name.ends_with(".tscn") else scene_name + ".tscn"
-	var path := "res://scenery/" + file
-	if ResourceLoader.exists(path):
-		return path
-	# não está em res://scenery/: procura o arquivo no projeto (só funciona rodando pelo editor)
-	var found := _find_file("res://", file)
-	return found if found != "" else path
-
-
-func _find_file(dir_path: String, file_name: String) -> String:
-	var dir := DirAccess.open(dir_path)
-	if dir == null:
-		return ""
-	if dir.file_exists(file_name):
-		return dir_path.path_join(file_name)
-	for sub in dir.get_directories():
-		if sub.begins_with("."):
-			continue
-		var found := _find_file(dir_path.path_join(sub), file_name)
-		if found != "":
-			return found
-	return ""

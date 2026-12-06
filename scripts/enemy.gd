@@ -33,7 +33,7 @@ var step_timer := 0.0
 
 @export_group("Movimento")
 @export var patrol_speed := 2.0
-@export var chase_speed := 5.0
+@export var chase_speed := 4.0
 @export var search_speed := 3.5
 @export var acceleration := 14.0
 @export var turn_speed := 8.0

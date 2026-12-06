@@ -1,6 +1,6 @@
 // Francisco Cidade  |  https://fcidade.com  |  https://fcidade.itch.io
 shader_type spatial;
-render_mode vertex_lighting, diffuse_lambert, specular_disabled, shadows_disabled, fog_disabled, cull_back, depth_draw_opaque, blend_mix;
+render_mode diffuse_lambert, specular_disabled, shadows_disabled, fog_disabled, cull_back, depth_draw_opaque, blend_mix;
 // PSX: a PlayStation 1 look for any 3D mesh. Vertex snapping and jitter, affine texture warping, per-vertex
 // lighting and fog, 15-bit color with dithering, sphere-mapped metal, emission, billboards and alpha cutout in one material.
 // Godot 4.x, Spatial, works in Forward+, Mobile and Compatibility. CC0: use it, change it, sell it with your game.

@@ -22,15 +22,15 @@ bbcode_enabled = true
 text = "[center][color=yellow]DISPOSITIVO DE DADOS[/color][/center]
 [color=yellow]
 [center]Estado do arquivo:[color=green] 85.54% - pouca corrupção[/color]
-Data da ultima edição: 15/11/2097[/center]
+Data da ultima edição: 15/11/2069[/center]
 
-Mundo da p?otector X, conheça as n&vwstecnologias!
-Muitos de voccces n4o devem conhecer o mais novo 
-Xspace, u0m 1oca~ onde sua vida nao tempra#zo eseu
-Cem anos serão os novos 30!
-Venha para protector X e garanta ja su%alvação, é
-Impossivel perder essa chance!
-Inicie sua nova vida com a protector X!!!!!
+[color=red]M[color=yellow]undo da p?otector X, conheça as n&vwstecnologias!
+[color=red]M[color=yellow]uitos de voccces n4o devem conhecer o mais novo 
+[color=red]X[color=yellow]space, u0m 1oca~ onde sua vida nao tempra#zo eseu
+[color=red]C[color=yellow]em anos serão os novos 30!
+[color=red]V[color=yellow]enha para protector X e garanta ja su%alvação, é
+[color=red]I[color=yellow]mpossivel perder essa chance!
+[color=red]I[color=yellow]nicie sua nova vida com a protector X!!!!!
 >"
 
 [node name="RichTextLabel2" type="RichTextLabel" parent="." unique_id=1983467034]
