@@ -1,6 +1,6 @@
 # Silicon Cage
 
-**Silicon Cage** é um jogo de terror e sobrevivência em primeira pessoa inspirado em *Granny*, desenvolvido utilizando a engine **Godot**.
+**Silicon Cage** é um jogo de terror e sobrevivência em primeira pessoa inspirado visualmente na *Puppet Combo*, desenvolvido utilizando a engine **Godot**.
 
 ---
 
